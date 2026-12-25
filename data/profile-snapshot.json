@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-25T14:39:31.799Z",
+  "generatedAt": "2026-12-25T15:23:17.923Z",
   "user": {
     "login": "SatyamxAI",
-    "name": "SATYANARAYAN NAYAK",
-    "role": "Software Developer · AI/ML · IT & Technical Support",
-    "education": "B.Tech CSE '27 · SMIT Berhampur",
+    "name": "Satyanarayan Nayak",
+    "role": "Software Developer · AI/ML Engineer · IT & Systems",
+    "education": "B.Tech CSE '27",
     "location": "Open to Relocation & Remote",
     "url": "https://github.com/SatyamxAI",
     "createdAt": "2023-08-12T03:25:36Z",
@@ -80,17 +80,15 @@
     {
       "period": "NOV 2025 - JAN 2026",
       "role": "AI Intern",
-      "org": "Infosys Springboard",
-      "dept": "Internship 6.0 · B6-7",
+      "org": "Infosys",
       "stack": "Python · Streamlit · OCR · Ollama",
       "impact": "CodeGenie LLM chatbot & eval pipeline",
       "tone": "accent-2"
     },
     {
       "period": "MAY 2026 - JUN 2026",
-      "role": "Full-Stack Dev Intern",
+      "role": "Full-Stack Intern",
       "org": "Rashtriya Ispat Nigam",
-      "dept": "Vizag Steel · IT & ERP",
       "stack": "Node.js · Express · MySQL · JWT",
       "impact": "16-table ERP inventory & RBAC workflow",
       "tone": "amber"
@@ -99,7 +97,6 @@
       "period": "JUL 2026 - OCT 2026",
       "role": "AI/ML Intern -> Captain",
       "org": "Uptoskills",
-      "dept": "AI/ML Division",
       "stack": "Python · ML · Computer Vision",
       "impact": "Bus-stop crowd CV, deepfake & tank AI",
       "tone": "accent"
@@ -114,13 +111,13 @@
       "items": [
         "Python",
         "OpenAI API",
-        "Ollama LLMs",
+        "Ollama",
         "YOLOv8",
         "OpenCV",
         "ByteTrack",
         "scikit-learn",
         "spaCy",
-        "OCR Pipelines",
+        "OCR",
         "Streamlit"
       ]
     },
@@ -232,27 +229,23 @@
   ],
   "social": [
     {
-      "id": "github",
-      "label": "GITHUB",
-      "value": "@SatyamxAI",
-      "url": "https://github.com/SatyamxAI"
+      "id": "huggingface",
+      "label": "Hugging Face",
+      "url": "https://huggingface.co/SatyamxAI"
     },
     {
       "id": "linkedin",
-      "label": "LINKEDIN",
-      "value": "in/SatyamxAI",
+      "label": "LinkedIn",
       "url": "https://www.linkedin.com/in/SatyamxAI"
     },
     {
       "id": "portfolio",
-      "label": "PORTFOLIO",
-      "value": "satya.runs-on.dev",
+      "label": "Portfolio",
       "url": "https://satya.runs-on.dev/"
     },
     {
       "id": "instagram",
-      "label": "INSTAGRAM",
-      "value": "@sn_satyam_",
+      "label": "Instagram",
       "url": "https://www.instagram.com/sn_satyam_"
     }
   ]

@@ -1,20 +1,20 @@
 <div align="center">
 
-<a href="https://github.com/SatyamxAI"><img src="./cards/01-hero.svg" width="840" alt="Satyanarayan Nayak (@SatyamxAI) — Software Developer, AI/ML, and IT & Technical Support identity card with live GitHub repository telemetry" /></a>
+<a href="https://satya.runs-on.dev/"><img src="./cards/01-hero.svg" width="840" alt="Satyanarayan Nayak (@SatyamxAI) — Software Developer, AI/ML Engineer, and IT & Systems profile with live repository telemetry linking to https://satya.runs-on.dev/" /></a>
 
 <br />
 
-<a href="https://www.linkedin.com/in/SatyamxAI"><img src="./cards/02-experience.svg" width="840" alt="Work experience and credentials: AI Intern at Infosys Springboard, Full-Stack Dev Intern at Rashtriya Ispat Nigam Ltd., AI/ML Intern and Team Captain at Uptoskills, and B.Tech CSE 2027" /></a>
+<a href="https://www.linkedin.com/in/SatyamxAI"><img src="./cards/02-experience.svg" width="840" alt="Work experience and credentials: AI Intern at Infosys, Full-Stack Intern at Rashtriya Ispat Nigam, AI/ML Intern and Captain at Uptoskills, and B.Tech CSE 2027" /></a>
 
 <br />
 
-<a href="https://github.com/SatyamxAI?tab=repositories"><img src="./cards/03-stack.svg" width="840" alt="Technical stack pinout across AI/ML and Vision (Python, OpenAI API, YOLOv8, OpenCV, OCR), Web and Backend (Node.js, Express, Next.js), Data and Cloud (MySQL, Azure, GCP, Docker), and IT Core Tools (Linux, C, Git)" /></a>
+<a href="https://github.com/SatyamxAI?tab=repositories"><img src="./cards/03-stack.svg" width="840" alt="Technical stack quadrant across AI/ML and Vision (Python, OpenAI API, YOLOv8, OpenCV, OCR), Web and Backend (Node.js, Express, Next.js), Databases and Cloud (MySQL, Azure, IBM Cloud, GCP, Docker), and IT/Core Tools" /></a>
 
 <br />
 
 <p align="center">
-  <a href="https://github.com/SatyamxAI?tab=repositories"><img src="./cards/04-stats.svg" width="49%" alt="Live automated GitHub metrics for SatyamxAI: repository count, original commits, stars received, core languages, and latest pushed repository" /></a>
-  <a href="https://github.com/SatyamxAI?tab=repositories"><img src="./cards/05-languages.svg" width="49%" alt="Automated GitHub Linguist core language distribution across SatyamxAI JavaScript, CSS, HTML, Python, C, and Shell repositories" /></a>
+  <a href="https://github.com/SatyamxAI?tab=repositories"><img src="./cards/04-stats.svg" width="49%" alt="Live automated GitHub metrics for SatyamxAI: repository count, original commits, stars earned, and latest pushed repository" /></a>
+  <a href="https://github.com/SatyamxAI?tab=repositories"><img src="./cards/05-languages.svg" width="49%" alt="Automated GitHub Linguist core language distribution across JavaScript, CSS, HTML, Python, and C repositories" /></a>
 </p>
 
 <p align="center">
@@ -28,12 +28,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SatyamxAI"><img src="./cards/social-github.svg" width="24%" alt="GitHub profile redirect for @SatyamxAI" /></a>
-  <a href="https://www.linkedin.com/in/SatyamxAI"><img src="./cards/social-linkedin.svg" width="24%" alt="LinkedIn profile redirect for in/SatyamxAI" /></a>
-  <a href="https://satya.runs-on.dev/"><img src="./cards/social-portfolio.svg" width="24%" alt="Portfolio website redirect for satya.runs-on.dev" /></a>
-  <a href="https://www.instagram.com/sn_satyam_"><img src="./cards/social-instagram.svg" width="24%" alt="Instagram profile redirect for @sn_satyam_" /></a>
+  <a href="https://huggingface.co/SatyamxAI"><img src="./cards/social-huggingface.svg" width="24%" alt="Hugging Face profile for SatyamxAI" /></a>
+  <a href="https://www.linkedin.com/in/SatyamxAI"><img src="./cards/social-linkedin.svg" width="24%" alt="LinkedIn profile for SatyamxAI" /></a>
+  <a href="https://satya.runs-on.dev/"><img src="./cards/social-portfolio.svg" width="24%" alt="Portfolio website satya.runs-on.dev" /></a>
+  <a href="https://www.instagram.com/sn_satyam_"><img src="./cards/social-instagram.svg" width="24%" alt="Instagram profile for SatyamxAI" /></a>
 </p>
 
-<a href="https://satya.runs-on.dev/"><img src="./cards/08-footer.svg" width="840" alt="Terminal footer for Satyanarayan Nayak (@SatyamxAI) linking to https://satya.runs-on.dev/" /></a>
+<a href="https://satya.runs-on.dev/"><img src="./cards/08-footer.svg" width="840" alt="Minimal footer linking to https://satya.runs-on.dev/" /></a>
 
 </div>

@@ -18,7 +18,7 @@ const EXPECTED_CARDS = [
   'project-02.svg',
   'project-03.svg',
   'project-04.svg',
-  'social-github.svg',
+  'social-huggingface.svg',
   'social-linkedin.svg',
   'social-portfolio.svg',
   'social-instagram.svg',
@@ -35,7 +35,9 @@ function check(cond, msg) {
 
 const readme = fs.readFileSync(README_PATH, 'utf8');
 check(!readme.includes('proton.me') && !readme.includes('gmail.com') && !readme.includes('mailto:'), 'README.md must not include email');
+check(!/\bSMIT\b|\bBerhampur\b|Infosys Springboard/i.test(readme), 'README.md must not include SMIT, Berhampur, or Infosys Springboard');
 check(readme.includes('https://satya.runs-on.dev/'), 'README.md must include https://satya.runs-on.dev/');
+check(readme.includes('https://huggingface.co/SatyamxAI'), 'README.md must include https://huggingface.co/SatyamxAI');
 
 for (const file of EXPECTED_CARDS) {
   const fullPath = path.join(CARDS_DIR, file);
@@ -51,8 +53,8 @@ for (const file of EXPECTED_CARDS) {
   check(!svg.includes('<script'), `${file}: must not contain <script>`);
   check(!svg.includes('/* __FONT_FACES__ */'), `${file}: font placeholder replaced`);
   check(!svg.includes('proton.me') && !svg.includes('mailto:'), `${file}: must not contain email`);
+  check(!/\bSMIT\b|\bBerhampur\b|Infosys Springboard/i.test(svg), `${file}: must not contain SMIT, Berhampur, or Infosys Springboard`);
 
-  // Ensure Kotlin/Dart/Flutter are omitted from profile-level cards (only Vanishly project-01 keeps its own repo language)
   if (file !== 'project-01.svg') {
     check(!/\bKotlin\b|\bJetpack Compose\b|\bFlutter\b|\bDart\b/i.test(svg), `${file}: unexpected mobile-only tech outside Vanishly card`);
   }
@@ -87,7 +89,7 @@ for (const file of EXPECTED_CARDS) {
   check(Boolean(m), `README.md: ${file} must be wrapped inside a clickable <a href="https://..."> link`);
   check(alt.length >= 20, `README.md: missing or too-short alt text for ${file}`);
 
-  console.log(`PASS: ${file.padEnd(22)} ${sizeKB.toFixed(1).padStart(5)} KB | dur=${durMatch?.[1]}s | alt="${alt.slice(0, 42)}..."`);
+  console.log(`PASS: ${file.padEnd(24)} ${sizeKB.toFixed(1).padStart(5)} KB | dur=${durMatch?.[1]}s | alt="${alt.slice(0, 40)}..."`);
 }
 
 if (failures > 0) {

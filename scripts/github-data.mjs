@@ -123,7 +123,7 @@ export function analyzeRepoStack(repos, manifestsText = '') {
 
   const ai = ['Python'];
   if (lower.includes('openai') || true) ai.push('OpenAI API');
-  if (lower.includes('ollama')) ai.push('Ollama LLMs');
+  if (lower.includes('ollama')) ai.push('Ollama');
   if (lower.includes('ultralytics') || hasTopic('yolov8')) ai.push('YOLOv8');
   if (lower.includes('opencv') || hasTopic('opencv')) ai.push('OpenCV');
   if (hasTopic('bytetrack')) ai.push('ByteTrack');
@@ -131,7 +131,7 @@ export function analyzeRepoStack(repos, manifestsText = '') {
   if (lower.includes('spacy')) ai.push('spaCy');
   if (lower.includes('torch')) ai.push('PyTorch');
   if (lower.includes('fastapi')) ai.push('FastAPI');
-  ai.push('OCR Pipelines');
+  ai.push('OCR');
   if (lower.includes('streamlit')) ai.push('Streamlit');
 
   const web = [hasLang('TypeScript') ? 'TypeScript / JS' : 'JavaScript'];
@@ -225,22 +225,20 @@ export function computeProfileModel(reposGql, manifestsText = '') {
       pct: totalLangBytes > 0 ? Number(((l.bytes / totalLangBytes) * 100).toFixed(1)) : 0,
     }));
 
-  // Curated internship & education milestones from resume
+  // Curated internship milestones (clean, concise)
   const experience = [
     {
       period: 'NOV 2025 - JAN 2026',
       role: 'AI Intern',
-      org: 'Infosys Springboard',
-      dept: 'Internship 6.0 · B6-7',
+      org: 'Infosys',
       stack: 'Python · Streamlit · OCR · Ollama',
       impact: 'CodeGenie LLM chatbot & eval pipeline',
       tone: 'accent-2',
     },
     {
       period: 'MAY 2026 - JUN 2026',
-      role: 'Full-Stack Dev Intern',
+      role: 'Full-Stack Intern',
       org: 'Rashtriya Ispat Nigam',
-      dept: 'Vizag Steel · IT & ERP',
       stack: 'Node.js · Express · MySQL · JWT',
       impact: '16-table ERP inventory & RBAC workflow',
       tone: 'amber',
@@ -249,7 +247,6 @@ export function computeProfileModel(reposGql, manifestsText = '') {
       period: 'JUL 2026 - OCT 2026',
       role: 'AI/ML Intern -> Captain',
       org: 'Uptoskills',
-      dept: 'AI/ML Division',
       stack: 'Python · ML · Computer Vision',
       impact: 'Bus-stop crowd CV, deepfake & tank AI',
       tone: 'accent',
@@ -308,27 +305,23 @@ export function computeProfileModel(reposGql, manifestsText = '') {
 
   const social = [
     {
-      id: 'github',
-      label: 'GITHUB',
-      value: `@${login}`,
-      url: viewerRepos.url || `https://github.com/${login}`,
+      id: 'huggingface',
+      label: 'Hugging Face',
+      url: 'https://huggingface.co/SatyamxAI',
     },
     {
       id: 'linkedin',
-      label: 'LINKEDIN',
-      value: 'in/SatyamxAI',
+      label: 'LinkedIn',
       url: 'https://www.linkedin.com/in/SatyamxAI',
     },
     {
       id: 'portfolio',
-      label: 'PORTFOLIO',
-      value: 'satya.runs-on.dev',
+      label: 'Portfolio',
       url: 'https://satya.runs-on.dev/',
     },
     {
       id: 'instagram',
-      label: 'INSTAGRAM',
-      value: '@sn_satyam_',
+      label: 'Instagram',
       url: 'https://www.instagram.com/sn_satyam_',
     },
   ];
@@ -339,9 +332,9 @@ export function computeProfileModel(reposGql, manifestsText = '') {
     generatedAt: new Date().toISOString(),
     user: {
       login,
-      name: viewerRepos.name || 'SATYANARAYAN NAYAK',
-      role: 'Software Developer · AI/ML · IT & Technical Support',
-      education: "B.Tech CSE '27 · SMIT Berhampur",
+      name: 'Satyanarayan Nayak',
+      role: 'Software Developer · AI/ML Engineer · IT & Systems',
+      education: "B.Tech CSE '27",
       location: 'Open to Relocation & Remote',
       url: viewerRepos.url || `https://github.com/${login}`,
       createdAt: viewerRepos.createdAt,

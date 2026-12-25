@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="201" height="62" viewBox="0 0 201 62" role="img" aria-labelledby="soc-huggingface-title soc-huggingface-desc">
+  <title id="soc-huggingface-title">Hugging Face — Satyanarayan Nayak</title>
+  <desc id="soc-huggingface-desc">Redirect to Hugging Face: https://huggingface.co/SatyamxAI</desc>
+  <defs>
+    <clipPath id="soc-huggingface-clip">
+      <rect x="0.5" y="0.5" width="200" height="61" rx="12"/>
+    </clipPath>
+    <radialGradient id="soc-huggingface-glow" cx="85%" cy="15%" r="58%">
+      <stop offset="0%" class="g-glow-a"/>
+      <stop offset="55%" class="g-glow-b"/>
+      <stop offset="100%" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="soc-huggingface-sweep-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" class="g-sw-e"/>
+      <stop offset="45%" class="g-sw-m"/>
+      <stop offset="55%" class="g-sw-c"/>
+      <stop offset="100%" class="g-sw-e"/>
+    </linearGradient>
+  </defs>
+  <style>
+    
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:swap;src:url("data:font/woff2;base64,d09GMgABAAAAAASsABAAAAAACQgAAARRAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhxaBmA/U1RBVEwAfBEICoYQhQULHgABNgIkAzgEIAWEJgcgDAcbRwdRlFDOEGRfFdjGtKEuggEGo4xOxLJ2W2J22Fz/+pcritev84WiiLzIS/DPc+y97/2K4H/G46A14CY2jqLpBCKJ1j7Q+j+d+k+yA3cBQNtBKUQsGVEOqwTy3nQinPsyFmgOwdaJmIfP2/vbbuKTCLoAgyigYXeBJxKAdIH+/gfwh53/hWWT10RsVaCzPl9/3BPl/3/v+NYG+9h6GHiYcTTWpLGpcC0LqIA6nu9NG3xroJ2ORwaNtTsxkL/WlSCQBABmEiExCSIQ15QEbe29oxAgCPgHQCBuoRk1Mj9t8oIdQoD24Z40+FfJXdFJ06GxQgAQgiAAUVX4ZCGfHiy71DMh+PEuAKtpf51QHMsARozHLUNXVgCudHnrz98e5o9B+V3o/TzEi1+gS04kyqCIAkPUbTAKCNi/eCvKIEUyAeLIAoCAAep+Bh8A/gEMAqCIJlAkswcoC0ML62rXiaehY2Bi503o+xb58RxDUySBAQn6FVGSAZAG0ASkwDcaAFVAcaaJQ4YTYYRVDoGDkklKAk4NwTERQUQeDEkAGEXkZGmayDCNqTHpAJ2/CEHnO5ZqHD4s9/KdYIxw3rm9cd8hQlgKcK7x0sEBQueHHGP41kTaBA5W3Ugle3vKuw8ke6kl0TuDzm/z7DtjCHsyQhObmrBkBSQG5mScyFqBad8uMoKVrRChMQqmCCTkoboSuY3p0QTz0gGiCXWEas9e4bBIL9D5THwRzoXBkw9Cz9sigWGg70TMfjcST8Smd03wI3CMn+odskxorjOq2oKckf7VgL6VmQWdoB33rnBR1XVTHelzZc1leS1XFadDZS8UBrYbS6u4ZqmlagHw5XJrZmpGzLWzxTdKfCUbxaw9V6RmOppBfmC7oaySa5KaIj52trfpK5fXjCirVytyay1rwe2ro5GtKVWz5eViVfRHwaU13s+9qchB+sRnLf3dLaNqF2/hkHIUXvWzRMooKkZsHBfZwHaWcCWdLFtRypVWQK/7VctjV+rzZ27oU6yaMpJa+3vahjjLjEmcLS5jCjtKJyEv0LQk6MbFsbJKluksGxPHdSsC5J1XbKanbyr020ApIAAgDKkINRA1ArAG4EI6wu6DAFwuu343biyE1v4PoOlPALzuPCJg+5OtP3+tVM/QX0AQBgOAgG+q9+QI5eFVAIEXTlOTMC1hEPqgktgOnZy90Ac9n4QFwIsAaReiroX33C3AIOFQgFoMePZVIml6hyzqGQUsuYKCxjgUUtfOChvKYBMklVGYqGeUISl+nVkwWOdgw7PrIuBZmWhM0DExMBJ00xE0c+OZ2Hn0cbBzKNDMwUprnI6bh6k3nKZYIa5VpGilLo2T0nLnNr5Gt2Y1J0pw6ftnt3BwWuF+i/BmKjZ0pBltga6MGzoGuXnUTEez1tHEm0aNHNyzVKo9+bizk0c1BsPANBrrpVZIg2vZMCdUyrzRm4Pm8fafYoDE38f/k50AAAA=") format("woff2");}
+
+    :root {
+      --bg: #0A0C10;
+      --surface: #11141B;
+      --surface-2: #171B24;
+      --border: #212733;
+      --border-hi: #30394A;
+      --text: #F8FAFC;
+      --text-2: #9CA3AF;
+      --text-3: #6B7280;
+      --accent: #10B981;
+      --accent-soft: rgba(16, 185, 129, 0.12);
+      --accent-2: #38BDF8;
+      --accent-2-soft: rgba(56, 189, 248, 0.12);
+      --amber: #F59E0B;
+      --violet: #A78BFA;
+      --lang-js: #F1E05A;
+      --lang-css: #8B5CF6;
+      --edge-hi: rgba(255, 255, 255, 0.09);
+      --glow-a: rgba(16, 185, 129, 0.10);
+      --glow-b: rgba(56, 189, 248, 0.06);
+      --sweep-edge: rgba(255, 255, 255, 0);
+      --sweep-mid: rgba(255, 255, 255, 0.045);
+      --sweep-core: rgba(16, 185, 129, 0.09);
+      --dur: 10s;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #FFFFFF;
+        --surface: #F9FAFB;
+        --surface-2: #F3F4F6;
+        --border: #E5E7EB;
+        --border-hi: #CBD5E1;
+        --text: #09090B;
+        --text-2: #52525B;
+        --text-3: #71717A;
+        --accent: #059669;
+        --accent-soft: rgba(5, 150, 105, 0.09);
+        --accent-2: #0284C7;
+        --accent-2-soft: rgba(2, 132, 199, 0.09);
+        --amber: #D97706;
+        --violet: #7C3AED;
+        --lang-js: #CA8A04;
+        --lang-css: #6D28D9;
+        --edge-hi: rgba(255, 255, 255, 0.9);
+        --glow-a: rgba(5, 150, 105, 0.08);
+        --glow-b: rgba(2, 132, 199, 0.05);
+        --sweep-edge: rgba(2, 132, 199, 0);
+        --sweep-mid: rgba(2, 132, 199, 0.05);
+        --sweep-core: rgba(5, 150, 105, 0.08);
+      }
+    }
+
+    svg {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      text-rendering: geometricPrecision;
+      shape-rendering: geometricPrecision;
+    }
+
+    .w4 { font-weight: 400; }
+    .w5 { font-weight: 500; }
+    .w7 { font-weight: 700; }
+
+    .bg { fill: var(--bg); }
+    .surface { fill: var(--surface); }
+    .surface-2 { fill: var(--surface-2); }
+    .frame { fill: none; stroke: var(--border); stroke-width: 1; }
+    .divider { stroke: var(--border); stroke-width: 1; }
+
+    .t1 { fill: var(--text); }
+    .t2 { fill: var(--text-2); }
+    .t3 { fill: var(--text-3); }
+    .acc { fill: var(--accent); }
+    .acc2 { fill: var(--accent-2); }
+    .amb { fill: var(--amber); }
+    .vio { fill: var(--violet); }
+
+    .c-acc { color: var(--accent); fill: var(--accent); }
+    .c-acc2 { color: var(--accent-2); fill: var(--accent-2); }
+    .c-t2 { color: var(--text-2); fill: var(--text-2); }
+    .c-t3 { color: var(--text-3); fill: var(--text-3); }
+    .c-amb { color: var(--amber); fill: var(--amber); }
+
+    .pill-acc { fill: var(--accent-soft); }
+    .pill-acc2 { fill: var(--accent-2-soft); }
+
+    .g-sw-e { stop-color: var(--sweep-edge); }
+    .g-sw-m { stop-color: var(--sweep-mid); }
+    .g-sw-c { stop-color: var(--sweep-core); }
+    .g-glow-a { stop-color: var(--glow-a); }
+    .g-glow-b { stop-color: var(--glow-b); }
+
+    @keyframes sqWave {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      4% { opacity: 0.16; transform: scale(0.72); }
+      12%, 92% { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes pxReveal {
+      0%, 100% { opacity: 1; transform: scaleX(1); }
+      3% { opacity: 0.35; transform: scaleX(0.06); }
+      14%, 93% { opacity: 1; transform: scaleX(1); }
+    }
+
+    @keyframes lightSweep {
+      0%, 24% { opacity: 0; transform: translateX(-240px) skewX(-20deg); }
+      30% { opacity: 1; }
+      48% { opacity: 1; transform: translateX(441px) skewX(-20deg); }
+      52%, 100% { opacity: 0; transform: translateX(441px) skewX(-20deg); }
+    }
+
+    @keyframes livePulse {
+      0%, 100% { opacity: 0.9; transform: scale(1); }
+      50% { opacity: 0.22; transform: scale(1.65); }
+    }
+
+    @keyframes cursorBlink {
+      0%, 48%, 100% { opacity: 1; }
+      50%, 96% { opacity: 0.1; }
+    }
+
+    @keyframes flowSignal {
+      0%, 100% { stroke-dashoffset: 0; opacity: 0.9; }
+      6% { stroke-dashoffset: 36; opacity: 0.35; }
+      18%, 92% { stroke-dashoffset: 0; opacity: 0.9; }
+    }
+
+    .sq {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: sqWave var(--dur) cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    .px-rev {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: pxReveal var(--dur) cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    .sweep {
+      animation: lightSweep var(--dur) ease-in-out infinite;
+    }
+
+    .pulse-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: livePulse 3s ease-in-out infinite;
+    }
+
+    .cursor {
+      animation: cursorBlink 1.25s steps(1, end) infinite;
+    }
+
+    .flow {
+      stroke-dasharray: 36;
+      animation: flowSignal var(--dur) ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+      .sweep { display: none !important; }
+    }
+  
+    
+  </style>
+
+  <g clip-path="url(#soc-huggingface-clip)">
+    <rect width="201" height="62" class="bg"/>
+    <rect width="201" height="62" fill="url(#soc-huggingface-glow)"/>
+    <line x1="12" y1="1" x2="189" y2="1" stroke="var(--edge-hi)" stroke-width="1"/>
+
+    
+      <rect x="14" y="14" width="34" height="34" rx="9" class="surface-2"/>
+      <g transform="translate(23, 23)" style="color:var(--amber);fill:var(--amber)"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" d="M8 14a5.8 5.8 0 1 0 0-11.6A5.8 5.8 0 0 0 8 14Z"/><circle cx="6" cy="7.2" r="0.85"/><circle cx="10" cy="7.2" r="0.85"/><path fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" d="M5.7 9.8c.6.8 1.4 1.2 2.3 1.2s1.7-.4 2.3-1.2"/><path fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" d="M2.2 10.6c-.8-.3-1.1-1-.7-1.6.4-.5 1.1-.4 1.6.1M13.8 10.6c.8-.3 1.1-1 .7-1.6-.4-.5-1.1-.4-1.6.1"/></g>
+      <text x="58" y="35" font-size="11.5" class="w7 t1">Hugging Face</text>
+      <rect class="sq" x="158" y="28" width="5" height="5" rx="1.2" fill="var(--amber)" style="animation-delay:0.00s"/>
+      <g transform="translate(172, 23) scale(0.9)" style="color:var(--text-3);fill:var(--text-3)"><path fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" d="M4.5 11.5L11.5 4.5M5.8 4.5h5.7v5.7"/></g>
+    
+
+    <rect class="sweep" x="0" y="-20" width="160" height="102" fill="url(#soc-huggingface-sweep-grad)"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="200" height="61" rx="12" class="frame"/>
+</svg>
