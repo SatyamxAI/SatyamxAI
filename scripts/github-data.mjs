@@ -149,7 +149,7 @@ export function analyzeRepoStack(repos, manifestsText = '') {
     {
       id: 'ai',
       label: 'AI / ML & VISION',
-      evidence: 'OpenAI · YOLOv8 · OCR · LLMs',
+      evidence: 'OpenAI · YOLOv8 · OCR',
       level: 5,
       items: [...new Set(ai)],
     },
@@ -170,7 +170,7 @@ export function analyzeRepoStack(repos, manifestsText = '') {
     {
       id: 'tooling',
       label: 'IT, CORE & TOOLS',
-      evidence: 'Linux · C · Networking · Git',
+      evidence: 'Linux · C · Net · Git',
       level: 4,
       items: [...new Set(itCore)],
     },

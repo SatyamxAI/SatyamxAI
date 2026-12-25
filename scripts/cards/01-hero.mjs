@@ -1,97 +1,98 @@
-import { esc, ICONS, renderBentoCard } from '../svg-theme.mjs';
+import { esc, ICONS, renderBlueprintShell } from '../svg-theme.mjs';
 
 export function renderHeroCard(data) {
   const { user, stats } = data;
   const latest = stats.latestRepo || {};
 
-  // Clean 3-layer AI/ML Neural Topology Graphic (NO "S" matrix)
-  const inNodes = [
-    { x: 592, y: 58 },
-    { x: 592, y: 92 },
-    { x: 592, y: 126 },
-  ];
-  const hidNodes = [
-    { x: 676, y: 46 },
-    { x: 676, y: 77 },
-    { x: 676, y: 108 },
-    { x: 676, y: 139 },
-  ];
-  const outNodes = [
-    { x: 760, y: 72 },
-    { x: 760, y: 114 },
-  ];
-
-  const edges = [];
-  inNodes.forEach((a, i) => {
-    hidNodes.forEach((b, j) => {
-      const hi = (i + j) % 3 === 0;
-      edges.push(
-        `<path d="M ${a.x + 10} ${a.y + 5} C ${a.x + 44} ${a.y + 5}, ${b.x - 34} ${b.y + 5}, ${b.x} ${b.y + 5}" fill="none" stroke="${hi ? 'var(--accent-2)' : 'var(--border)'}" stroke-width="${hi ? '1.3' : '0.9'}" stroke-opacity="${hi ? '0.65' : '0.75'}" class="${hi ? 'flow' : ''}" style="animation-delay:${((i + j) * 0.15).toFixed(2)}s"/>`
-      );
-    });
+  // Sequenced terminal LED status squares
+  const ledSquares = [0, 1, 2, 3].map((i) => {
+    const fill = i === 3 ? 'var(--accent)' : i === 2 ? 'var(--accent-2)' : 'var(--border-hi)';
+    return `<rect class="sq" x="${766 + i * 9}" y="167" width="6" height="6" rx="1.2" fill="${fill}" style="animation-delay:${(0.8 + i * 0.1).toFixed(2)}s"/>`;
   });
-  hidNodes.forEach((a, i) => {
-    outNodes.forEach((b, j) => {
-      const hi = (i + j) % 2 === 0;
-      edges.push(
-        `<path d="M ${a.x + 10} ${a.y + 5} C ${a.x + 44} ${a.y + 5}, ${b.x - 34} ${b.y + 5}, ${b.x} ${b.y + 5}" fill="none" stroke="${hi ? 'var(--accent)' : 'var(--border)'}" stroke-width="${hi ? '1.35' : '0.9'}" stroke-opacity="${hi ? '0.75' : '0.75'}" class="${hi ? 'flow' : ''}" style="animation-delay:${((i + j) * 0.18).toFixed(2)}s"/>`
-      );
-    });
-  });
-
-  const nodesSvg = [
-    ...inNodes.map(
-      (n, i) =>
-        `<rect class="sq" x="${n.x}" y="${n.y}" width="10" height="10" rx="2.5" fill="var(--surface-2)" stroke="var(--accent-2)" stroke-width="1.2" style="animation-delay:${(i * 0.14).toFixed(2)}s"/>`
-    ),
-    ...hidNodes.map(
-      (n, i) =>
-        `<rect class="sq" x="${n.x}" y="${n.y}" width="10" height="10" rx="2.5" fill="${i === 1 || i === 2 ? 'var(--accent-2)' : 'var(--surface-2)'}" stroke="var(--border-hi)" stroke-width="1" style="animation-delay:${(0.35 + i * 0.14).toFixed(2)}s"/>`
-    ),
-    ...outNodes.map(
-      (n, i) =>
-        `<rect class="sq" x="${n.x}" y="${n.y}" width="11" height="11" rx="3" fill="var(--accent)" style="animation-delay:${(0.85 + i * 0.16).toFixed(2)}s"/>`
-    ),
-  ];
 
   const body = `
-    <!-- Minimal Availability Pill -->
-    <g transform="translate(32, 26)">
-      <rect width="278" height="24" rx="12" class="pill-acc"/>
-      <circle cx="14" cy="12" r="4" fill="var(--accent)" class="pulse-ring"/>
-      <circle cx="14" cy="12" r="2.8" fill="var(--accent)"/>
-      <text x="26" y="15.5" font-size="10" class="w5 acc">Available · Software, AI/ML &amp; IT</text>
+    <!-- Live Status & Degree Pill -->
+    <g transform="translate(24, 38)">
+      <circle cx="6" cy="10" r="4.5" fill="var(--accent)" class="pulse-ring"/>
+      <circle cx="6" cy="10" r="3" fill="var(--accent)"/>
+      <text x="18" y="14" font-size="10.5" class="w7 acc">@${esc(user.login)}</text>
+      <text x="98" y="14" font-size="10.5" class="w4 t3">·</text>
+      <text x="110" y="14" font-size="10" class="w5 t2">${esc(user.education)}  ·  ${esc(user.location)}</text>
     </g>
 
-    <!-- Primary Editorial Identity -->
-    <text x="32" y="92" font-size="31" class="w7 t1" letter-spacing="-0.6">${esc(user.name)}</text>
-    <text x="32" y="116" font-size="12.5" class="w5 acc2">${esc(user.role)}</text>
-    <text x="32" y="140" font-size="11" class="w4 t2">Building Python LLM &amp; CV systems, Node.js/MySQL APIs, and Linux setups.</text>
+    <!-- Primary Display Identity -->
+    <text x="24" y="88" font-size="28" class="w7 t1" letter-spacing="-0.5">SATYANARAYAN NAYAK</text>
+    <text x="24" y="111" font-size="12" class="w5 acc2">${esc(user.role)}</text>
 
-    <!-- Clean Inline Footnote -->
-    <line x1="32" y1="158" x2="536" y2="158" class="divider"/>
-    <text x="32" y="178" font-size="10" class="w5 t2">${esc(user.education)}  ·  <tspan class="w7 t1">${stats.totalRepos}</tspan> repos  ·  <tspan class="w7 acc">${stats.originalCommits}</tspan> commits  ·  Latest: <tspan class="w5 t1">${esc(latest.name)}</tspan></text>
+    <!-- Concise Resume Summary -->
+    <text x="24" y="136" font-size="10.4" class="w4 t2">Shipping Python AI/ML (LLMs, OCR, CV), Node.js/MySQL APIs &amp; Linux systems.</text>
 
-    <!-- Right Minimal Neural Topology -->
-    ${edges.join('\n    ')}
-    ${nodesSvg.join('\n    ')}
+    <!-- Inline Automated Telemetry Strip -->
+    <line x1="24" y1="154" x2="532" y2="154" class="divider"/>
+    <text x="24" y="174" font-size="10.5" class="w7 t1">${stats.totalRepos} <tspan class="w4 t3">REPOS</tspan></text>
+    <text x="104" y="174" font-size="10.5" class="w4 t3">/</text>
+    <text x="120" y="174" font-size="10.5" class="w7 acc">${stats.originalCommits} <tspan class="w4 t3">COMMITS</tspan></text>
+    <text x="214" y="174" font-size="10.5" class="w4 t3">/</text>
+    <text x="230" y="174" font-size="10.5" class="w7 amb">${stats.totalStars} <tspan class="w4 t3">STARS</tspan></text>
+    <text x="304" y="174" font-size="10.5" class="w4 t3">/</text>
+    <text x="320" y="174" font-size="10.5" class="w5 acc2">satya.runs-on.dev</text>
 
-    <!-- Portfolio Pill Bottom-Right -->
-    <g transform="translate(626, 160)">
-      <rect width="182" height="26" rx="13" class="surface"/>
-      <text x="14" y="16.5" font-size="10" class="w5 t1">satya.runs-on.dev</text>
-      <g class="c-acc" transform="translate(158, 5.5) scale(0.85)">${ICONS.arrowUpRight}</g>
+    <g class="c-acc" transform="translate(24, 182) scale(0.75)">${ICONS.commit}</g>
+    <text x="42" y="191" font-size="9.5" class="w5 t3">LATEST PUSH: <tspan class="w7 t2">${esc(latest.name)}</tspan> (${esc(latest.pushedAt)}) · auto-synced</text>
+
+    <!-- Right Animated Mini Terminal Window (replaces S matrix) -->
+    <rect x="550" y="38" width="266" height="150" rx="7" class="surface"/>
+    <line x1="550" y1="59" x2="816" y2="59" class="divider"/>
+    <circle cx="564" cy="48.5" r="2.6" fill="var(--amber)" opacity="0.85"/>
+    <circle cx="574" cy="48.5" r="2.6" fill="var(--accent-2)" opacity="0.85"/>
+    <circle cx="584" cy="48.5" r="2.6" fill="var(--accent)" opacity="0.85"/>
+    <text x="804" y="51.5" font-size="8.5" class="w5 t3" text-anchor="end">satyamxai@dev:~/ai</text>
+
+    <!-- Animated Terminal Lines -->
+    <g class="term-line" style="animation-delay:0.1s">
+      <text x="562" y="77" font-size="9.5" class="w7 acc">$</text>
+      <text x="573" y="77" font-size="9.5" class="w5 acc2">cat profile.env</text>
     </g>
+
+    <g class="term-line" style="animation-delay:0.3s">
+      <text x="562" y="96" font-size="9" class="w5 t3">LANG</text>
+      <text x="602" y="96" font-size="9.5" class="w7 t1">Python · C · JS · SQL</text>
+    </g>
+
+    <g class="term-line" style="animation-delay:0.5s">
+      <text x="562" y="114" font-size="9" class="w5 t3">AI</text>
+      <text x="602" y="114" font-size="9.5" class="w7 acc">LLMs · YOLOv8 · OCR</text>
+    </g>
+
+    <g class="term-line" style="animation-delay:0.7s">
+      <text x="562" y="132" font-size="9" class="w5 t3">OPS</text>
+      <text x="602" y="132" font-size="9.5" class="w7 acc2">Node · MySQL · Linux</text>
+    </g>
+
+    <g class="term-line" style="animation-delay:0.9s">
+      <text x="562" y="152" font-size="9.5" class="w7 acc">$</text>
+      <text x="573" y="152" font-size="9.5" class="w5 t2">status</text>
+      <text x="615" y="152" font-size="9.5" class="w7 acc">READY</text>
+      <rect class="cursor" x="652" y="142.5" width="6" height="11" rx="1.2" fill="var(--accent)"/>
+    </g>
+
+    <line x1="562" y1="160" x2="804" y2="160" class="divider"/>
+    <text x="562" y="174" font-size="8.5" class="w5 t3">satya.runs-on.dev</text>
+    ${ledSquares.join('\n    ')}
   `;
 
-  return renderBentoCard({
+  return renderBlueprintShell({
     id: 'hero',
     width: 840,
     height: 204,
     durationSec: 12,
-    glowCorner: 'tr',
+    tag: '01 // IDENTITY',
+    meta: 'AUTO-SYNCED VIA GITHUB ACTIONS',
+    hasArrow: true,
     title: `${user.name} (@${user.login}) — Software Developer & AI/ML`,
-    desc: 'Minimal identity hero for Satyanarayan Nayak (@SatyamxAI), Software Developer, AI/ML Engineer, and IT & Systems.',
+    desc: 'Chamfered blueprint identity card with animated terminal console for Satyanarayan Nayak (@SatyamxAI).',
+    hasTopBus: false,
+    hasBottomBus: true,
     body,
   });
 }

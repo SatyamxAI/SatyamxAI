@@ -1,15 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="201" height="62" viewBox="0 0 201 62" role="img" aria-labelledby="soc-huggingface-title soc-huggingface-desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="201" height="78" viewBox="0 0 201 78" role="img" aria-labelledby="soc-huggingface-title soc-huggingface-desc">
   <title id="soc-huggingface-title">Hugging Face — Satyanarayan Nayak</title>
   <desc id="soc-huggingface-desc">Redirect to Hugging Face: https://huggingface.co/SatyamxAI</desc>
   <defs>
     <clipPath id="soc-huggingface-clip">
-      <rect x="0.5" y="0.5" width="200" height="61" rx="12"/>
+      <path d="M 8.75 0.75 L 190.25 0.75 L 200.25 10.75 L 200.25 69.25 Q 200.25 77.25 192.25 77.25 L 10.75 77.25 L 0.75 67.25 L 0.75 8.75 Q 0.75 0.75 8.75 0.75 Z"/>
     </clipPath>
-    <radialGradient id="soc-huggingface-glow" cx="85%" cy="15%" r="58%">
-      <stop offset="0%" class="g-glow-a"/>
-      <stop offset="55%" class="g-glow-b"/>
-      <stop offset="100%" stop-opacity="0"/>
-    </radialGradient>
+    <pattern id="soc-huggingface-grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M 11 9.5 v 3 M 9.5 11 h 3" stroke="var(--grid)" stroke-width="0.9"/>
+    </pattern>
     <linearGradient id="soc-huggingface-sweep-grad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" class="g-sw-e"/>
       <stop offset="45%" class="g-sw-m"/>
@@ -19,58 +17,56 @@
   </defs>
   <style>
     
-    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:swap;src:url("data:font/woff2;base64,d09GMgABAAAAAASsABAAAAAACQgAAARRAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhxaBmA/U1RBVEwAfBEICoYQhQULHgABNgIkAzgEIAWEJgcgDAcbRwdRlFDOEGRfFdjGtKEuggEGo4xOxLJ2W2J22Fz/+pcritev84WiiLzIS/DPc+y97/2K4H/G46A14CY2jqLpBCKJ1j7Q+j+d+k+yA3cBQNtBKUQsGVEOqwTy3nQinPsyFmgOwdaJmIfP2/vbbuKTCLoAgyigYXeBJxKAdIH+/gfwh53/hWWT10RsVaCzPl9/3BPl/3/v+NYG+9h6GHiYcTTWpLGpcC0LqIA6nu9NG3xroJ2ORwaNtTsxkL/WlSCQBABmEiExCSIQ15QEbe29oxAgCPgHQCBuoRk1Mj9t8oIdQoD24Z40+FfJXdFJ06GxQgAQgiAAUVX4ZCGfHiy71DMh+PEuAKtpf51QHMsARozHLUNXVgCudHnrz98e5o9B+V3o/TzEi1+gS04kyqCIAkPUbTAKCNi/eCvKIEUyAeLIAoCAAep+Bh8A/gEMAqCIJlAkswcoC0ML62rXiaehY2Bi503o+xb58RxDUySBAQn6FVGSAZAG0ASkwDcaAFVAcaaJQ4YTYYRVDoGDkklKAk4NwTERQUQeDEkAGEXkZGmayDCNqTHpAJ2/CEHnO5ZqHD4s9/KdYIxw3rm9cd8hQlgKcK7x0sEBQueHHGP41kTaBA5W3Ugle3vKuw8ke6kl0TuDzm/z7DtjCHsyQhObmrBkBSQG5mScyFqBad8uMoKVrRChMQqmCCTkoboSuY3p0QTz0gGiCXWEas9e4bBIL9D5THwRzoXBkw9Cz9sigWGg70TMfjcST8Smd03wI3CMn+odskxorjOq2oKckf7VgL6VmQWdoB33rnBR1XVTHelzZc1leS1XFadDZS8UBrYbS6u4ZqmlagHw5XJrZmpGzLWzxTdKfCUbxaw9V6RmOppBfmC7oaySa5KaIj52trfpK5fXjCirVytyay1rwe2ro5GtKVWz5eViVfRHwaU13s+9qchB+sRnLf3dLaNqF2/hkHIUXvWzRMooKkZsHBfZwHaWcCWdLFtRypVWQK/7VctjV+rzZ27oU6yaMpJa+3vahjjLjEmcLS5jCjtKJyEv0LQk6MbFsbJKluksGxPHdSsC5J1XbKanbyr020ApIAAgDKkINRA1ArAG4EI6wu6DAFwuu343biyE1v4PoOlPALzuPCJg+5OtP3+tVM/QX0AQBgOAgG+q9+QI5eFVAIEXTlOTMC1hEPqgktgOnZy90Ac9n4QFwIsAaReiroX33C3AIOFQgFoMePZVIml6hyzqGQUsuYKCxjgUUtfOChvKYBMklVGYqGeUISl+nVkwWOdgw7PrIuBZmWhM0DExMBJ00xE0c+OZ2Hn0cbBzKNDMwUprnI6bh6k3nKZYIa5VpGilLo2T0nLnNr5Gt2Y1J0pw6ftnt3BwWuF+i/BmKjZ0pBltga6MGzoGuXnUTEez1tHEm0aNHNyzVKo9+bizk0c1BsPANBrrpVZIg2vZMCdUyrzRm4Pm8fafYoDE38f/k50AAAA=") format("woff2");}
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:swap;src:url("data:font/woff2;base64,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") format("woff2");}
 
     :root {
-      --bg: #0A0C10;
-      --surface: #11141B;
-      --surface-2: #171B24;
-      --border: #212733;
-      --border-hi: #30394A;
+      --bg: #080B10;
+      --surface: #0F141C;
+      --surface-2: #151D28;
+      --border: #202B3A;
+      --border-hi: #33455C;
+      --grid: #151F2B;
       --text: #F8FAFC;
-      --text-2: #9CA3AF;
-      --text-3: #6B7280;
-      --accent: #10B981;
-      --accent-soft: rgba(16, 185, 129, 0.12);
+      --text-2: #94A3B8;
+      --text-3: #64748B;
+      --accent: #34D399;
+      --accent-soft: rgba(52, 211, 153, 0.12);
       --accent-2: #38BDF8;
       --accent-2-soft: rgba(56, 189, 248, 0.12);
       --amber: #F59E0B;
+      --amber-soft: rgba(245, 158, 11, 0.13);
       --violet: #A78BFA;
       --lang-js: #F1E05A;
       --lang-css: #8B5CF6;
-      --edge-hi: rgba(255, 255, 255, 0.09);
-      --glow-a: rgba(16, 185, 129, 0.10);
-      --glow-b: rgba(56, 189, 248, 0.06);
-      --sweep-edge: rgba(255, 255, 255, 0);
-      --sweep-mid: rgba(255, 255, 255, 0.045);
-      --sweep-core: rgba(16, 185, 129, 0.09);
+      --sweep-edge: rgba(56, 189, 248, 0);
+      --sweep-mid: rgba(248, 250, 252, 0.06);
+      --sweep-core: rgba(52, 211, 153, 0.11);
       --dur: 10s;
     }
 
     @media (prefers-color-scheme: light) {
       :root {
         --bg: #FFFFFF;
-        --surface: #F9FAFB;
-        --surface-2: #F3F4F6;
-        --border: #E5E7EB;
-        --border-hi: #CBD5E1;
-        --text: #09090B;
-        --text-2: #52525B;
-        --text-3: #71717A;
+        --surface: #F8FAFC;
+        --surface-2: #F1F5F9;
+        --border: #CBD5E1;
+        --border-hi: #64748B;
+        --grid: #E8EEF5;
+        --text: #0F172A;
+        --text-2: #475569;
+        --text-3: #64748B;
         --accent: #059669;
         --accent-soft: rgba(5, 150, 105, 0.09);
         --accent-2: #0284C7;
         --accent-2-soft: rgba(2, 132, 199, 0.09);
         --amber: #D97706;
+        --amber-soft: rgba(217, 119, 6, 0.10);
         --violet: #7C3AED;
         --lang-js: #CA8A04;
         --lang-css: #6D28D9;
-        --edge-hi: rgba(255, 255, 255, 0.9);
-        --glow-a: rgba(5, 150, 105, 0.08);
-        --glow-b: rgba(2, 132, 199, 0.05);
         --sweep-edge: rgba(2, 132, 199, 0);
-        --sweep-mid: rgba(2, 132, 199, 0.05);
-        --sweep-core: rgba(5, 150, 105, 0.08);
+        --sweep-mid: rgba(2, 132, 199, 0.06);
+        --sweep-core: rgba(5, 150, 105, 0.09);
       }
     }
 
@@ -85,9 +81,9 @@
     .w7 { font-weight: 700; }
 
     .bg { fill: var(--bg); }
-    .surface { fill: var(--surface); }
-    .surface-2 { fill: var(--surface-2); }
-    .frame { fill: none; stroke: var(--border); stroke-width: 1; }
+    .surface { fill: var(--surface); stroke: var(--border); stroke-width: 1; }
+    .surface-2 { fill: var(--surface-2); stroke: var(--border); stroke-width: 1; }
+    .frame { fill: none; stroke: var(--border); stroke-width: 1.25; }
     .divider { stroke: var(--border); stroke-width: 1; }
 
     .t1 { fill: var(--text); }
@@ -104,25 +100,20 @@
     .c-t3 { color: var(--text-3); fill: var(--text-3); }
     .c-amb { color: var(--amber); fill: var(--amber); }
 
-    .pill-acc { fill: var(--accent-soft); }
-    .pill-acc2 { fill: var(--accent-2-soft); }
-
     .g-sw-e { stop-color: var(--sweep-edge); }
     .g-sw-m { stop-color: var(--sweep-mid); }
     .g-sw-c { stop-color: var(--sweep-core); }
-    .g-glow-a { stop-color: var(--glow-a); }
-    .g-glow-b { stop-color: var(--glow-b); }
 
     @keyframes sqWave {
       0%, 100% { opacity: 1; transform: scale(1); }
-      4% { opacity: 0.16; transform: scale(0.72); }
-      12%, 92% { opacity: 1; transform: scale(1); }
+      4% { opacity: 0.16; transform: scale(0.7); }
+      11%, 92% { opacity: 1; transform: scale(1); }
     }
 
     @keyframes pxReveal {
       0%, 100% { opacity: 1; transform: scaleX(1); }
-      3% { opacity: 0.35; transform: scaleX(0.06); }
-      14%, 93% { opacity: 1; transform: scaleX(1); }
+      3% { opacity: 0.3; transform: scaleX(0.06); }
+      13%, 93% { opacity: 1; transform: scaleX(1); }
     }
 
     @keyframes lightSweep {
@@ -134,18 +125,24 @@
 
     @keyframes livePulse {
       0%, 100% { opacity: 0.9; transform: scale(1); }
-      50% { opacity: 0.22; transform: scale(1.65); }
+      50% { opacity: 0.22; transform: scale(1.7); }
     }
 
     @keyframes cursorBlink {
       0%, 48%, 100% { opacity: 1; }
-      50%, 96% { opacity: 0.1; }
+      50%, 96% { opacity: 0.12; }
     }
 
-    @keyframes flowSignal {
-      0%, 100% { stroke-dashoffset: 0; opacity: 0.9; }
-      6% { stroke-dashoffset: 36; opacity: 0.35; }
-      18%, 92% { stroke-dashoffset: 0; opacity: 0.9; }
+    @keyframes termLineReveal {
+      0%, 100% { opacity: 1; transform: translateY(0px); }
+      4% { opacity: 0.22; transform: translateY(2px); }
+      14%, 92% { opacity: 1; transform: translateY(0px); }
+    }
+
+    @keyframes drawTrace {
+      0%, 100% { stroke-dashoffset: 0; opacity: 0.95; }
+      4% { stroke-dashoffset: 44; opacity: 0.4; }
+      16%, 92% { stroke-dashoffset: 0; opacity: 0.95; }
     }
 
     .sq {
@@ -158,6 +155,10 @@
       transform-box: fill-box;
       transform-origin: left center;
       animation: pxReveal var(--dur) cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    .term-line {
+      animation: termLineReveal var(--dur) ease-out infinite;
     }
 
     .sweep {
@@ -174,9 +175,9 @@
       animation: cursorBlink 1.25s steps(1, end) infinite;
     }
 
-    .flow {
-      stroke-dasharray: 36;
-      animation: flowSignal var(--dur) ease-in-out infinite;
+    .trace-anim {
+      stroke-dasharray: 44;
+      animation: drawTrace var(--dur) ease-in-out infinite;
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -191,20 +192,33 @@
   </style>
 
   <g clip-path="url(#soc-huggingface-clip)">
-    <rect width="201" height="62" class="bg"/>
-    <rect width="201" height="62" fill="url(#soc-huggingface-glow)"/>
-    <line x1="12" y1="1" x2="189" y2="1" stroke="var(--edge-hi)" stroke-width="1"/>
+    <rect width="201" height="78" class="bg"/>
+    <rect width="201" height="78" fill="url(#soc-huggingface-grid)"/>
 
+    <rect class="sq" x="18" y="15" width="5" height="5" rx="1" fill="var(--border-hi)" style="animation-delay:0.00s"/>
+    <rect class="sq" x="25" y="15" width="5" height="5" rx="1" fill="var(--accent-2)" style="animation-delay:0.09s"/>
+    <rect class="sq" x="32" y="15" width="5" height="5" rx="1" fill="var(--amber)" style="animation-delay:0.18s"/>
+    <text x="44" y="21" font-size="10" class="w7 t2" letter-spacing="0.8">07.1</text>
     
-      <rect x="14" y="14" width="34" height="34" rx="9" class="surface-2"/>
-      <g transform="translate(23, 23)" style="color:var(--amber);fill:var(--amber)"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" d="M8 14a5.8 5.8 0 1 0 0-11.6A5.8 5.8 0 0 0 8 14Z"/><circle cx="6" cy="7.2" r="0.85"/><circle cx="10" cy="7.2" r="0.85"/><path fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" d="M5.7 9.8c.6.8 1.4 1.2 2.3 1.2s1.7-.4 2.3-1.2"/><path fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" d="M2.2 10.6c-.8-.3-1.1-1-.7-1.6.4-.5 1.1-.4 1.6.1M13.8 10.6c.8-.3 1.1-1 .7-1.6-.4-.5-1.1-.4-1.6.1"/></g>
-      <text x="58" y="35" font-size="11.5" class="w7 t1">Hugging Face</text>
-      <rect class="sq" x="158" y="28" width="5" height="5" rx="1.2" fill="var(--amber)" style="animation-delay:0.00s"/>
-      <g transform="translate(172, 23) scale(0.9)" style="color:var(--text-3);fill:var(--text-3)"><path fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" d="M4.5 11.5L11.5 4.5M5.8 4.5h5.7v5.7"/></g>
     
 
-    <rect class="sweep" x="0" y="-20" width="160" height="102" fill="url(#soc-huggingface-sweep-grad)"/>
+    
+      <rect x="16" y="34" width="32" height="32" rx="6" class="surface-2"/>
+      <g transform="translate(24, 42)" style="color:var(--amber);fill:var(--amber)"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" d="M8 14a5.8 5.8 0 1 0 0-11.6A5.8 5.8 0 0 0 8 14Z"/><circle cx="6" cy="7.2" r="0.85"/><circle cx="10" cy="7.2" r="0.85"/><path fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" d="M5.7 9.8c.6.8 1.4 1.2 2.3 1.2s1.7-.4 2.3-1.2"/><path fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" d="M2.2 10.6c-.8-.3-1.1-1-.7-1.6.4-.5 1.1-.4 1.6.1M13.8 10.6c.8-.3 1.1-1 .7-1.6-.4-.5-1.1-.4-1.6.1"/></g>
+      <text x="58" y="54" font-size="11.5" class="w7 t1">Hugging Face</text>
+
+      <rect x="165" y="39" width="22" height="22" rx="4" class="surface-2"/>
+      <g transform="translate(168, 42)" style="color:var(--amber);fill:var(--amber)"><path fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" d="M4.5 11.5L11.5 4.5M5.8 4.5h5.7v5.7"/></g>
+    
+
+    <rect class="sweep" x="0" y="-20" width="160" height="118" fill="url(#soc-huggingface-sweep-grad)"/>
   </g>
 
-  <rect x="0.5" y="0.5" width="200" height="61" rx="12" class="frame"/>
+  <path d="M 8.75 0.75 L 190.25 0.75 L 200.25 10.75 L 200.25 69.25 Q 200.25 77.25 192.25 77.25 L 10.75 77.25 L 0.75 67.25 L 0.75 8.75 Q 0.75 0.75 8.75 0.75 Z" class="frame"/>
+  <path d="M 173 0.75 L 191 0.75 L 200.25 10 L 200.25 26" stroke="var(--amber)" stroke-width="1.6" fill="none" stroke-opacity="0.85"/>
+  <path d="M 0.75 52 L 0.75 68 L 10 77.25 L 28 77.25" stroke="var(--accent-2)" stroke-width="1.4" fill="none" stroke-opacity="0.55"/>
+  <line x1="100.5" y1="0" x2="100.5" y2="7" stroke="var(--amber)" stroke-width="1.5" stroke-opacity="0.6"/>
+       <rect x="98.5" y="5" width="4" height="4" rx="1" fill="var(--amber)"/>
+  <line x1="100.5" y1="71" x2="100.5" y2="78" stroke="var(--amber)" stroke-width="1.5" stroke-opacity="0.6"/>
+       <rect x="98.5" y="69" width="4" height="4" rx="1" fill="var(--amber)"/>
 </svg>
