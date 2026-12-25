@@ -1,0 +1,438 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="304" viewBox="0 0 840 304" role="img" aria-labelledby="stack-title stack-desc">
+  <title id="stack-title">Technology Stack — Based on Repository Analysis</title>
+  <desc id="stack-desc">Verified technologies extracted from SatyamxAI repository manifests across Mobile/Android, AI/ML/Vision, Web/Backend, and Build/Cloud.</desc>
+  <defs>
+    <clipPath id="stack-clip">
+      <rect x="0.75" y="0.75" width="838.5" height="302.5" rx="12"/>
+    </clipPath>
+    <pattern id="stack-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.8" class="grid-dot"/>
+    </pattern>
+    <linearGradient id="stack-sweep-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" class="g-sw-e"/>
+      <stop offset="45%" class="g-sw-m"/>
+      <stop offset="55%" class="g-sw-c"/>
+      <stop offset="100%" class="g-sw-e"/>
+    </linearGradient>
+    
+  </defs>
+  <style>
+    
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:swap;src:url("data:font/woff2;base64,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") format("woff2");}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:500;font-display:swap;src:url("data:font/woff2;base64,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") format("woff2");}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:swap;src:url("data:font/woff2;base64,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") format("woff2");}
+
+    :root {
+      --bg: #0B0F14;
+      --surface: #111822;
+      --surface-2: #16202C;
+      --border: #232E3D;
+      --border-hi: #344459;
+      --grid: #151E29;
+      --text: #F1F5F9;
+      --text-2: #94A3B8;
+      --text-3: #64748B;
+      --accent: #34D399;
+      --accent-soft: rgba(52, 211, 153, 0.14);
+      --accent-2: #38BDF8;
+      --accent-2-soft: rgba(56, 189, 248, 0.14);
+      --amber: #F59E0B;
+      --amber-soft: rgba(245, 158, 11, 0.15);
+      --violet: #A78BFA;
+      --lang-js: #F1E05A;
+      --lang-css: #8B5CF6;
+      --c0: #161E29;
+      --c1: #0E4429;
+      --c2: #006D32;
+      --c3: #26A641;
+      --c4: #39D353;
+      --sweep-edge: rgba(56, 189, 248, 0);
+      --sweep-mid: rgba(241, 245, 249, 0.08);
+      --sweep-core: rgba(52, 211, 153, 0.11);
+      --dur: 12s;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #FFFFFF;
+        --surface: #F8FAFC;
+        --surface-2: #F1F5F9;
+        --border: #CBD5E1;
+        --border-hi: #94A3B8;
+        --grid: #EEF2F7;
+        --text: #0F172A;
+        --text-2: #475569;
+        --text-3: #64748B;
+        --accent: #059669;
+        --accent-soft: rgba(5, 150, 105, 0.10);
+        --accent-2: #0284C7;
+        --accent-2-soft: rgba(2, 132, 199, 0.10);
+        --amber: #D97706;
+        --amber-soft: rgba(217, 119, 6, 0.11);
+        --violet: #7C3AED;
+        --lang-js: #CA8A04;
+        --lang-css: #6D28D9;
+        --c0: #EBEDF0;
+        --c1: #9BE9A8;
+        --c2: #40C463;
+        --c3: #30A14E;
+        --c4: #216E39;
+        --sweep-edge: rgba(2, 132, 199, 0);
+        --sweep-mid: rgba(2, 132, 199, 0.07);
+        --sweep-core: rgba(5, 150, 105, 0.09);
+      }
+    }
+
+    svg {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      text-rendering: geometricPrecision;
+      shape-rendering: geometricPrecision;
+    }
+
+    .w4 { font-weight: 400; }
+    .w5 { font-weight: 500; }
+    .w7 { font-weight: 700; }
+
+    .bg { fill: var(--bg); }
+    .surface { fill: var(--surface); stroke: var(--border); stroke-width: 1; }
+    .surface-2 { fill: var(--surface-2); stroke: var(--border); stroke-width: 1; }
+    .frame { fill: none; stroke: var(--border); stroke-width: 1.25; }
+    .divider { stroke: var(--border); stroke-width: 1; }
+    .tick { stroke: var(--border-hi); stroke-width: 1.25; stroke-linecap: square; }
+    .grid-dot { fill: var(--grid); }
+
+    .t1 { fill: var(--text); }
+    .t2 { fill: var(--text-2); }
+    .t3 { fill: var(--text-3); }
+    .acc { fill: var(--accent); }
+    .acc2 { fill: var(--accent-2); }
+    .amb { fill: var(--amber); }
+
+    .c-acc { color: var(--accent); fill: var(--accent); }
+    .c-acc2 { color: var(--accent-2); fill: var(--accent-2); }
+    .c-t2 { color: var(--text-2); fill: var(--text-2); }
+    .c-t3 { color: var(--text-3); fill: var(--text-3); }
+    .c-amb { color: var(--amber); fill: var(--amber); }
+
+    .badge-acc { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 0.75; stroke-opacity: 0.45; }
+    .badge-acc2 { fill: var(--accent-2-soft); stroke: var(--accent-2); stroke-width: 0.75; stroke-opacity: 0.45; }
+    .badge-amb { fill: var(--amber-soft); stroke: var(--amber); stroke-width: 0.75; stroke-opacity: 0.45; }
+
+    .g-sw-e { stop-color: var(--sweep-edge); }
+    .g-sw-m { stop-color: var(--sweep-mid); }
+    .g-sw-c { stop-color: var(--sweep-core); }
+
+    /* Finished default state at 0% and 100%, sequenced reveal inside loop */
+    @keyframes sqWave {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      4% { opacity: 0.14; transform: scale(0.7); }
+      11%, 92% { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes pxReveal {
+      0%, 100% { opacity: 1; transform: scaleX(1); }
+      3% { opacity: 0.3; transform: scaleX(0.06); }
+      13%, 93% { opacity: 1; transform: scaleX(1); }
+    }
+
+    @keyframes pxRevealY {
+      0%, 100% { opacity: 1; transform: scaleY(1); }
+      3% { opacity: 0.3; transform: scaleY(0.12); }
+      13%, 93% { opacity: 1; transform: scaleY(1); }
+    }
+
+    @keyframes lightSweep {
+      0%, 24% { opacity: 0; transform: translateX(-240px) skewX(-20deg); }
+      30% { opacity: 1; }
+      48% { opacity: 1; transform: translateX(1080px) skewX(-20deg); }
+      52%, 100% { opacity: 0; transform: translateX(1080px) skewX(-20deg); }
+    }
+
+    @keyframes livePulse {
+      0%, 100% { opacity: 0.9; transform: scale(1); }
+      50% { opacity: 0.25; transform: scale(1.65); }
+    }
+
+    @keyframes cursorBlink {
+      0%, 48%, 100% { opacity: 1; }
+      50%, 96% { opacity: 0.12; }
+    }
+
+    @keyframes tileFocus {
+      0%, 100% { stroke: var(--border); }
+      10%, 22% { stroke: var(--accent); }
+      28% { stroke: var(--border); }
+    }
+
+    .sq {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: sqWave var(--dur) cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    .px-rev {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: pxReveal var(--dur) cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    .px-rev-y {
+      transform-box: fill-box;
+      transform-origin: center bottom;
+      animation: pxRevealY var(--dur) cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    .sweep {
+      animation: lightSweep var(--dur) ease-in-out infinite;
+    }
+
+    .pulse-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: livePulse 3s ease-in-out infinite;
+    }
+
+    .cursor {
+      animation: cursorBlink 1.25s steps(1, end) infinite;
+    }
+
+    .tile-focus {
+      animation: tileFocus var(--dur) ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+      .sweep { display: none !important; }
+    }
+  
+    
+  </style>
+
+  <g clip-path="url(#stack-clip)">
+    <rect width="840" height="304" class="bg"/>
+    <rect width="840" height="304" fill="url(#stack-grid)"/>
+
+    <!-- Header bar -->
+    <rect x="0" y="0" width="840" height="38" fill="var(--surface)"/>
+    <line x1="0" y1="38" x2="840" y2="38" class="divider"/>
+    <rect class="sq" x="18" y="13" width="4" height="4" rx="1" fill="var(--border-hi)" style="animation-delay:0.00s"/>
+    <rect class="sq" x="18" y="19" width="4" height="4" rx="1" fill="var(--border-hi)" style="animation-delay:0.08s"/>
+    <rect class="sq" x="24" y="13" width="4" height="4" rx="1" fill="var(--accent)" style="animation-delay:0.16s"/>
+    <rect class="sq" x="24" y="19" width="4" height="4" rx="1" fill="var(--border-hi)" style="animation-delay:0.24s"/>
+    <rect class="sq" x="30" y="13" width="4" height="4" rx="1" fill="var(--border-hi)" style="animation-delay:0.32s"/>
+    <rect class="sq" x="30" y="19" width="4" height="4" rx="1" fill="var(--accent-2)" style="animation-delay:0.40s"/>
+    <rect class="sq" x="36" y="13" width="4" height="4" rx="1" fill="var(--border-hi)" style="animation-delay:0.48s"/>
+    <rect class="sq" x="36" y="19" width="4" height="4" rx="1" fill="var(--accent)" style="animation-delay:0.56s"/>
+    <text x="48" y="23" font-size="11" class="w7 t1" letter-spacing="0.6">03 / TECHNOLOGY STACK</text>
+    <text x="822" y="23" font-size="10.5" class="w5 t3" text-anchor="end">DERIVED FROM REPO MANIFESTS (GRADLE · PIP · NPM · PUBSPEC)</text>
+
+    <!-- Main Card Content -->
+    
+        <g>
+          <rect x="22" y="54" width="390" height="114" rx="8" class="surface tile-focus" style="animation-delay:0.0s"/>
+          <rect x="34" y="65" width="26" height="26" rx="6" fill="var(--surface-2)" stroke="var(--accent)" stroke-opacity="0.45"/>
+          <g transform="translate(39, 70)" style="color:var(--accent);fill:var(--accent)"><rect x="4" y="1.7" width="8" height="12.6" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path stroke="currentColor" stroke-width="1.4" stroke-linecap="round" d="M6.8 11.8h2.4"/></g>
+          <text x="68" y="76" font-size="11" class="w7 t1" letter-spacing="0.4">MOBILE &amp; ANDROID</text>
+          <text x="68" y="89" font-size="9.5" class="w4 t3">Vanishly · VEIL · Studify</text>
+          <rect class="sq" x="352" y="68" width="6" height="6" rx="1" fill="var(--accent)" stroke="none" style="animation-delay:0.00s"/>
+          <rect class="sq" x="361" y="68" width="6" height="6" rx="1" fill="var(--accent)" stroke="none" style="animation-delay:0.08s"/>
+          <rect class="sq" x="370" y="68" width="6" height="6" rx="1" fill="var(--accent)" stroke="none" style="animation-delay:0.16s"/>
+          <rect class="sq" x="379" y="68" width="6" height="6" rx="1" fill="var(--accent)" stroke="none" style="animation-delay:0.24s"/>
+          <rect class="sq" x="388" y="68" width="6" height="6" rx="1" fill="var(--accent)" stroke="none" style="animation-delay:0.32s"/>
+          <line x1="34" y1="98" x2="400" y2="98" class="divider"/>
+          
+          <g transform="translate(34, 106)">
+            <rect width="49" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">Kotlin</text>
+          </g>
+          <g transform="translate(89, 106)">
+            <rect width="100" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">Jetpack Compose</text>
+          </g>
+          <g transform="translate(195, 106)">
+            <rect width="72" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">Material 3</text>
+          </g>
+          <g transform="translate(273, 106)">
+            <rect width="54" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">Room DB</text>
+          </g>
+          <g transform="translate(333, 106)">
+            <rect width="54" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">CameraX</text>
+          </g>
+          <g transform="translate(34, 132)">
+            <rect width="77" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">WorkManager</text>
+          </g>
+          <g transform="translate(117, 132)">
+            <rect width="66" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">DataStore</text>
+          </g>
+          <g transform="translate(189, 132)">
+            <rect width="95" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">Flutter / Dart</text>
+          </g>
+          <g transform="translate(290, 132)">
+            <rect width="60" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">Riverpod</text>
+          </g>
+          <g transform="translate(356, 132)">
+            <rect width="37" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">Hive</text>
+          </g>
+        </g>
+        <g>
+          <rect x="428" y="54" width="390" height="114" rx="8" class="surface tile-focus" style="animation-delay:2.5s"/>
+          <rect x="440" y="65" width="26" height="26" rx="6" fill="var(--surface-2)" stroke="var(--accent-2)" stroke-opacity="0.45"/>
+          <g transform="translate(445, 70)" style="color:var(--accent-2);fill:var(--accent-2)"><rect x="3.5" y="3.5" width="9" height="9" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.35"/><path stroke="currentColor" stroke-width="1.35" stroke-linecap="round" d="M6 1.5v2m4-2v2m-4 9v2m4-2v2M1.5 6h2m-2 4h2m9-4h2m-2 4h2"/></g>
+          <text x="474" y="76" font-size="11" class="w7 t1" letter-spacing="0.4">AI, ML &amp; VISION</text>
+          <text x="474" y="89" font-size="9.5" class="w4 t3">Crowd Monitor · CodeGen-AI · FoodGoalAI</text>
+          <rect class="sq" x="758" y="68" width="6" height="6" rx="1" fill="var(--accent-2)" stroke="none" style="animation-delay:0.20s"/>
+          <rect class="sq" x="767" y="68" width="6" height="6" rx="1" fill="var(--accent-2)" stroke="none" style="animation-delay:0.28s"/>
+          <rect class="sq" x="776" y="68" width="6" height="6" rx="1" fill="var(--accent-2)" stroke="none" style="animation-delay:0.36s"/>
+          <rect class="sq" x="785" y="68" width="6" height="6" rx="1" fill="var(--accent-2)" stroke="none" style="animation-delay:0.44s"/>
+          <rect class="sq" x="794" y="68" width="6" height="6" rx="1" fill="var(--accent-2)" stroke="none" style="animation-delay:0.52s"/>
+          <line x1="440" y1="98" x2="806" y2="98" class="divider"/>
+          
+          <g transform="translate(440, 106)">
+            <rect width="49" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">Python</text>
+          </g>
+          <g transform="translate(495, 106)">
+            <rect width="49" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">YOLOv8</text>
+          </g>
+          <g transform="translate(550, 106)">
+            <rect width="49" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">OpenCV</text>
+          </g>
+          <g transform="translate(605, 106)">
+            <rect width="66" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">ByteTrack</text>
+          </g>
+          <g transform="translate(677, 106)">
+            <rect width="83" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">scikit-learn</text>
+          </g>
+          <g transform="translate(440, 132)">
+            <rect width="43" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">spaCy</text>
+          </g>
+          <g transform="translate(489, 132)">
+            <rect width="77" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">Ollama LLMs</text>
+          </g>
+          <g transform="translate(572, 132)">
+            <rect width="66" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">Streamlit</text>
+          </g>
+          <g transform="translate(644, 132)">
+            <rect width="89" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">Tesseract OCR</text>
+          </g>
+        </g>
+        <g>
+          <rect x="22" y="182" width="390" height="114" rx="8" class="surface tile-focus" style="animation-delay:5.0s"/>
+          <rect x="34" y="193" width="26" height="26" rx="6" fill="var(--surface-2)" stroke="var(--amber)" stroke-opacity="0.45"/>
+          <g transform="translate(39, 198)" style="color:var(--amber);fill:var(--amber)"><rect x="1.8" y="2.5" width="12.4" height="11" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.35"/><path stroke="currentColor" stroke-width="1.35" stroke-linecap="round" d="M1.8 5.6h12.4M6 8.3l-1.5 1.4L6 11.1m4-2.8l1.5 1.4-1.5 1.4"/></g>
+          <text x="68" y="204" font-size="11" class="w7 t1" letter-spacing="0.4">WEB &amp; BACKEND</text>
+          <text x="68" y="217" font-size="9.5" class="w4 t3">VSP ERP · satyam · smitara · STRIKE</text>
+          <rect class="sq" x="352" y="196" width="6" height="6" rx="1" fill="var(--amber)" stroke="none" style="animation-delay:0.40s"/>
+          <rect class="sq" x="361" y="196" width="6" height="6" rx="1" fill="var(--amber)" stroke="none" style="animation-delay:0.48s"/>
+          <rect class="sq" x="370" y="196" width="6" height="6" rx="1" fill="var(--amber)" stroke="none" style="animation-delay:0.56s"/>
+          <rect class="sq" x="379" y="196" width="6" height="6" rx="1" fill="var(--amber)" stroke="none" style="animation-delay:0.64s"/>
+          <rect class="sq" x="388" y="196" width="6" height="6" rx="1" fill="var(--surface-2)" stroke="var(--border)" style="animation-delay:0.72s"/>
+          <line x1="34" y1="226" x2="400" y2="226" class="divider"/>
+          
+          <g transform="translate(34, 234)">
+            <rect width="72" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">JavaScript</text>
+          </g>
+          <g transform="translate(112, 234)">
+            <rect width="112" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">Node.js / Express</text>
+          </g>
+          <g transform="translate(230, 234)">
+            <rect width="43" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">MySQL</text>
+          </g>
+          <g transform="translate(279, 234)">
+            <rect width="72" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">JWT / RBAC</text>
+          </g>
+          <g transform="translate(34, 260)">
+            <rect width="83" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">HTML5 / CSS3</text>
+          </g>
+          <g transform="translate(123, 260)">
+            <rect width="49" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">PDFKit</text>
+          </g>
+          <g transform="translate(178, 260)">
+            <rect width="54" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">ExcelJS</text>
+          </g>
+          <g transform="translate(238, 260)">
+            <rect width="89" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">REST / OkHttp</text>
+          </g>
+        </g>
+        <g>
+          <rect x="428" y="182" width="390" height="114" rx="8" class="surface tile-focus" style="animation-delay:7.5s"/>
+          <rect x="440" y="193" width="26" height="26" rx="6" fill="var(--surface-2)" stroke="var(--violet)" stroke-opacity="0.45"/>
+          <g transform="translate(445, 198)" style="color:var(--violet);fill:var(--violet)"><path fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" d="M8 1.8l5.2 3v6.4L8 14.2l-5.2-3V4.8L8 1.8Zm0 12.4V8m5.2-3.2L8 8 2.8 4.8"/></g>
+          <text x="474" y="204" font-size="11" class="w7 t1" letter-spacing="0.4">BUILD &amp; CLOUD</text>
+          <text x="474" y="217" font-size="9.5" class="w4 t3">Vanishly · VEIL-Photos · CI</text>
+          <rect class="sq" x="758" y="196" width="6" height="6" rx="1" fill="var(--violet)" stroke="none" style="animation-delay:0.60s"/>
+          <rect class="sq" x="767" y="196" width="6" height="6" rx="1" fill="var(--violet)" stroke="none" style="animation-delay:0.68s"/>
+          <rect class="sq" x="776" y="196" width="6" height="6" rx="1" fill="var(--violet)" stroke="none" style="animation-delay:0.76s"/>
+          <rect class="sq" x="785" y="196" width="6" height="6" rx="1" fill="var(--violet)" stroke="none" style="animation-delay:0.84s"/>
+          <rect class="sq" x="794" y="196" width="6" height="6" rx="1" fill="var(--surface-2)" stroke="var(--border)" style="animation-delay:0.92s"/>
+          <line x1="440" y1="226" x2="806" y2="226" class="divider"/>
+          
+          <g transform="translate(440, 234)">
+            <rect width="72" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">Gradle KTS</text>
+          </g>
+          <g transform="translate(518, 234)">
+            <rect width="60" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">KSP / R8</text>
+          </g>
+          <g transform="translate(584, 234)">
+            <rect width="118" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">Firebase Auth / AI</text>
+          </g>
+          <g transform="translate(708, 234)">
+            <rect width="43" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">Moshi</text>
+          </g>
+          <g transform="translate(440, 260)">
+            <rect width="89" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">gomobile / Go</text>
+          </g>
+          <g transform="translate(535, 260)">
+            <rect width="112" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">GitHub Actions CI</text>
+          </g>
+          <g transform="translate(653, 260)">
+            <rect width="77" height="20" rx="4" class="surface-2"/>
+            <text x="7" y="13.5" font-size="9.5" class="w5 t1">Shell / Git</text>
+          </g>
+        </g>
+
+    <!-- Subtle Light Sweep -->
+    <rect class="sweep" x="0" y="-20" width="160" height="344" fill="url(#stack-sweep-grad)"/>
+  </g>
+
+  <!-- Outer Precision Frame + Corner Registration Marks + Inter-Card Bus -->
+  <rect x="0.75" y="0.75" width="838.5" height="302.5" rx="12" class="frame"/>
+  <path class="tick" fill="none" d="M12 0.75h-6a5.25 5.25 0 0 0-5.25 5.25v6M828 0.75h6a5.25 5.25 0 0 1 5.25 5.25v6M12 303.25h-6a5.25 5.25 0 0 1-5.25-5.25v-6M828 303.25h6a5.25 5.25 0 0 0 5.25-5.25v-6"/>
+  <line x1="420" y1="0" x2="420" y2="7" stroke="var(--accent)" stroke-width="1.5" stroke-opacity="0.55"/>
+       <rect x="418" y="5" width="4" height="4" rx="1" fill="var(--accent)"/>
+  <line x1="420" y1="297" x2="420" y2="304" stroke="var(--accent)" stroke-width="1.5" stroke-opacity="0.55"/>
+       <rect x="418" y="295" width="4" height="4" rx="1" fill="var(--accent)"/>
+</svg>
