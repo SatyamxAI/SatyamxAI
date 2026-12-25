@@ -216,14 +216,14 @@ export function analyzeRepoStack(repos, manifests = {}) {
     {
       id: 'ai',
       label: 'AI, ML & VISION',
-      evidence: 'Crowd Monitor · CodeGen-AI · FoodGoalAI',
+      evidence: 'CrowdCV · CodeGen · FoodGoal',
       level: 5,
       items: ai,
     },
     {
       id: 'web',
       label: 'WEB & BACKEND',
-      evidence: 'VSP ERP · satyam · smitara · STRIKE',
+      evidence: 'VSP ERP · satyam · STRIKE',
       level: 4,
       items: web,
     },
@@ -459,20 +459,14 @@ export function computeProfileModel(reposGql, contribGql, manifests = {}) {
     {
       id: 'portfolio',
       label: 'PORTFOLIO',
-      value: 'satyam-blush.vercel.app',
-      url: 'https://satyam-blush.vercel.app',
+      value: 'satya.runs-on.dev',
+      url: 'https://satya.runs-on.dev/',
     },
     {
       id: 'instagram',
       label: 'INSTAGRAM',
       value: '@sn_satyam_',
       url: 'https://www.instagram.com/sn_satyam_',
-    },
-    {
-      id: 'email',
-      label: 'EMAIL',
-      value: 'dev.satyam@proton.me',
-      url: 'mailto:dev.satyam@proton.me',
     },
   ];
 

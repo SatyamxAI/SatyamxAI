@@ -1,80 +1,69 @@
-import { esc, ICONS, renderCardShell } from '../svg-theme.mjs';
+import { esc, ICONS, renderBlueprintShell } from '../svg-theme.mjs';
 
 export function renderStackCard(data) {
   const { stack } = data;
-  const cardW = 390;
-  const cardH = 114;
-  const gap = 16;
+  const tones = ['accent', 'accent-2', 'amber', 'violet'];
 
-  const pillarsSvg = stack
+  const rowsSvg = stack
     .map((pillar, idx) => {
-      const col = idx % 2;
-      const row = Math.floor(idx / 2);
-      const x = 22 + col * (cardW + gap);
-      const y = 54 + row * (cardH + 14);
-      const tone =
-        idx === 0 ? 'accent' : idx === 1 ? 'accent-2' : idx === 2 ? 'amber' : 'violet';
+      const y = 44 + idx * 49;
+      const tone = tones[idx] || 'accent';
+      const iconPath = ICONS[pillar.id] || ICONS.tooling;
 
-      // 5-square sequenced meter
+      // 5-square sequenced level meter
       const meter = [];
       for (let s = 0; s < 5; s++) {
         const filled = s < pillar.level;
         meter.push(
-          `<rect class="sq" x="${x + cardW - 60 + s * 9}" y="${y + 14}" width="6" height="6" rx="1" fill="${filled ? `var(--${tone})` : 'var(--surface-2)'}" stroke="${filled ? 'none' : 'var(--border)'}" style="animation-delay:${(idx * 0.2 + s * 0.08).toFixed(2)}s"/>`
+          `<rect class="sq" x="${198 + s * 8}" y="${y + 16}" width="5.5" height="5.5" rx="1" fill="${filled ? `var(--${tone})` : 'var(--surface-2)'}" style="animation-delay:${(idx * 0.18 + s * 0.07).toFixed(2)}s"/>`
         );
       }
 
-      // Lay out pills across 2 clean rows within 366px inner width
-      const maxX = x + cardW - 12;
-      let px = x + 12;
-      let py = y + 52;
-      let rowNum = 0;
+      // Single-row clean token pills on right (x=250..816)
+      let px = 250;
+      const maxX = 816;
       const pills = [];
-
       for (let p = 0; p < pillar.items.length; p++) {
         const item = pillar.items[p];
         const pw = Math.round(item.length * 5.75 + 14);
-        if (px + pw > maxX) {
-          rowNum += 1;
-          if (rowNum > 1) break;
-          px = x + 12;
-          py += 26;
-        }
+        if (px + pw > maxX) break;
         pills.push(`
-          <g transform="translate(${px}, ${py})">
-            <rect width="${pw}" height="20" rx="4" class="surface-2"/>
-            <text x="7" y="13.5" font-size="9.5" class="w5 t1">${esc(item)}</text>
+          <g transform="translate(${px}, ${y + 9})">
+            <rect width="${pw}" height="21" rx="4" class="surface-2"/>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">${esc(item)}</text>
           </g>`);
         px += pw + 6;
       }
 
-      const iconPath = ICONS[pillar.id] || ICONS.tooling;
+      const divider =
+        idx < stack.length - 1
+          ? `<line x1="22" y1="${y + 42}" x2="818" y2="${y + 42}" class="divider"/>`
+          : '';
 
       return `
         <g>
-          <rect x="${x}" y="${y}" width="${cardW}" height="${cardH}" rx="8" class="surface tile-focus" style="animation-delay:${(idx * 2.5).toFixed(1)}s"/>
-          <rect x="${x + 12}" y="${y + 11}" width="26" height="26" rx="6" fill="var(--surface-2)" stroke="var(--${tone})" stroke-opacity="0.45"/>
-          <g transform="translate(${x + 17}, ${y + 16})" style="color:var(--${tone});fill:var(--${tone})">${iconPath}</g>
-          <text x="${x + 46}" y="${y + 22}" font-size="11" class="w7 t1" letter-spacing="0.4">${esc(pillar.label)}</text>
-          <text x="${x + 46}" y="${y + 35}" font-size="9.5" class="w4 t3">${esc(pillar.evidence)}</text>
+          <g transform="translate(22, ${y + 11})" style="color:var(--${tone});fill:var(--${tone})">${iconPath}</g>
+          <text x="45" y="${y + 19}" font-size="10.5" class="w7 t1" letter-spacing="0.4">${esc(pillar.label)}</text>
+          <text x="45" y="${y + 32}" font-size="9" class="w4 t3">${esc(pillar.evidence)}</text>
           ${meter.join('\n          ')}
-          <line x1="${x + 12}" y1="${y + 44}" x2="${x + cardW - 12}" y2="${y + 44}" class="divider"/>
+          <line x1="242" y1="${y + 6}" x2="242" y2="${y + 34}" class="divider"/>
           ${pills.join('')}
+          ${divider}
         </g>`;
     })
     .join('');
 
-  return renderCardShell({
+  return renderBlueprintShell({
     id: 'stack',
     width: 840,
-    height: 304,
+    height: 244,
     durationSec: 12,
-    moduleTag: '03 / TECHNOLOGY STACK',
-    metaTag: 'DERIVED FROM REPO MANIFESTS (GRADLE · PIP · NPM · PUBSPEC)',
+    tag: '03 // TECHNOLOGY STACK (MANIFEST PINOUT)',
+    meta: 'EXTRACTED FROM GRADLE · PIP · NPM · PUBSPEC',
     title: 'Technology Stack — Based on Repository Analysis',
-    desc: 'Verified technologies extracted from SatyamxAI repository manifests across Mobile/Android, AI/ML/Vision, Web/Backend, and Build/Cloud.',
+    desc: 'Hardware pinout-style specification of verified technologies extracted from SatyamxAI repository manifests.',
     hasTopBus: true,
     hasBottomBus: true,
-    body: pillarsSvg,
+    body: rowsSvg,
   });
 }

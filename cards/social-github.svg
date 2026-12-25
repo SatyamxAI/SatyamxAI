@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="201" height="80" viewBox="0 0 201 80" role="img" aria-labelledby="soc-github-title soc-github-desc">
+  <title id="soc-github-title">GITHUB — @SatyamxAI</title>
+  <desc id="soc-github-desc">Redirect to SatyamxAI GITHUB: https://github.com/SatyamxAI</desc>
+  <defs>
+    <clipPath id="soc-github-clip">
+      <path d="M 8.75 0.75 L 190.25 0.75 L 200.25 10.75 L 200.25 71.25 Q 200.25 79.25 192.25 79.25 L 10.75 79.25 L 0.75 69.25 L 0.75 8.75 Q 0.75 0.75 8.75 0.75 Z"/>
+    </clipPath>
+    <pattern id="soc-github-grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M 11 9.5 v 3 M 9.5 11 h 3" stroke="var(--grid)" stroke-width="0.9"/>
+    </pattern>
+    <linearGradient id="soc-github-sweep-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" class="g-sw-e"/>
+      <stop offset="45%" class="g-sw-m"/>
+      <stop offset="55%" class="g-sw-c"/>
+      <stop offset="100%" class="g-sw-e"/>
+    </linearGradient>
+    
+  </defs>
+  <style>
+    
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:swap;src:url("data:font/woff2;base64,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") format("woff2");}
+
+    :root {
+      --bg: #080B10;
+      --surface: #0F141C;
+      --surface-2: #151D28;
+      --border: #202B3A;
+      --border-hi: #33455C;
+      --grid: #151F2B;
+      --text: #F8FAFC;
+      --text-2: #94A3B8;
+      --text-3: #64748B;
+      --accent: #34D399;
+      --accent-soft: rgba(52, 211, 153, 0.12);
+      --accent-2: #38BDF8;
+      --accent-2-soft: rgba(56, 189, 248, 0.12);
+      --amber: #F59E0B;
+      --amber-soft: rgba(245, 158, 11, 0.13);
+      --violet: #A78BFA;
+      --lang-js: #F1E05A;
+      --lang-css: #8B5CF6;
+      --c0: #141B24;
+      --c1: #0E4429;
+      --c2: #006D32;
+      --c3: #26A641;
+      --c4: #39D353;
+      --sweep-edge: rgba(56, 189, 248, 0);
+      --sweep-mid: rgba(248, 250, 252, 0.06);
+      --sweep-core: rgba(52, 211, 153, 0.11);
+      --dur: 10s;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #FFFFFF;
+        --surface: #F8FAFC;
+        --surface-2: #F1F5F9;
+        --border: #CBD5E1;
+        --border-hi: #64748B;
+        --grid: #E8EEF5;
+        --text: #0F172A;
+        --text-2: #475569;
+        --text-3: #64748B;
+        --accent: #059669;
+        --accent-soft: rgba(5, 150, 105, 0.09);
+        --accent-2: #0284C7;
+        --accent-2-soft: rgba(2, 132, 199, 0.09);
+        --amber: #D97706;
+        --amber-soft: rgba(217, 119, 6, 0.10);
+        --violet: #7C3AED;
+        --lang-js: #CA8A04;
+        --lang-css: #6D28D9;
+        --c0: #EBEDF0;
+        --c1: #9BE9A8;
+        --c2: #40C463;
+        --c3: #30A14E;
+        --c4: #216E39;
+        --sweep-edge: rgba(2, 132, 199, 0);
+        --sweep-mid: rgba(2, 132, 199, 0.06);
+        --sweep-core: rgba(5, 150, 105, 0.09);
+      }
+    }
+
+    svg {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      text-rendering: geometricPrecision;
+      shape-rendering: geometricPrecision;
+    }
+
+    .w4 { font-weight: 400; }
+    .w5 { font-weight: 500; }
+    .w7 { font-weight: 700; }
+
+    .bg { fill: var(--bg); }
+    .surface { fill: var(--surface); stroke: var(--border); stroke-width: 1; }
+    .surface-2 { fill: var(--surface-2); stroke: var(--border); stroke-width: 1; }
+    .frame { fill: none; stroke: var(--border); stroke-width: 1.25; }
+    .divider { stroke: var(--border); stroke-width: 1; }
+    .bevel-acc { stroke: var(--accent); stroke-width: 1.5; fill: none; opacity: 0.75; }
+
+    .t1 { fill: var(--text); }
+    .t2 { fill: var(--text-2); }
+    .t3 { fill: var(--text-3); }
+    .acc { fill: var(--accent); }
+    .acc2 { fill: var(--accent-2); }
+    .amb { fill: var(--amber); }
+    .vio { fill: var(--violet); }
+
+    .c-acc { color: var(--accent); fill: var(--accent); }
+    .c-acc2 { color: var(--accent-2); fill: var(--accent-2); }
+    .c-t2 { color: var(--text-2); fill: var(--text-2); }
+    .c-t3 { color: var(--text-3); fill: var(--text-3); }
+    .c-amb { color: var(--amber); fill: var(--amber); }
+
+    .badge-acc { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 0.75; stroke-opacity: 0.45; }
+    .badge-acc2 { fill: var(--accent-2-soft); stroke: var(--accent-2); stroke-width: 0.75; stroke-opacity: 0.45; }
+    .badge-amb { fill: var(--amber-soft); stroke: var(--amber); stroke-width: 0.75; stroke-opacity: 0.45; }
+
+    .g-sw-e { stop-color: var(--sweep-edge); }
+    .g-sw-m { stop-color: var(--sweep-mid); }
+    .g-sw-c { stop-color: var(--sweep-core); }
+
+    @keyframes sqWave {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      4% { opacity: 0.16; transform: scale(0.7); }
+      11%, 92% { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes pxReveal {
+      0%, 100% { opacity: 1; transform: scaleX(1); }
+      3% { opacity: 0.3; transform: scaleX(0.06); }
+      13%, 93% { opacity: 1; transform: scaleX(1); }
+    }
+
+    @keyframes pxRevealY {
+      0%, 100% { opacity: 1; transform: scaleY(1); }
+      3% { opacity: 0.3; transform: scaleY(0.12); }
+      13%, 93% { opacity: 1; transform: scaleY(1); }
+    }
+
+    @keyframes lightSweep {
+      0%, 24% { opacity: 0; transform: translateX(-240px) skewX(-20deg); }
+      30% { opacity: 1; }
+      48% { opacity: 1; transform: translateX(441px) skewX(-20deg); }
+      52%, 100% { opacity: 0; transform: translateX(441px) skewX(-20deg); }
+    }
+
+    @keyframes livePulse {
+      0%, 100% { opacity: 0.9; transform: scale(1); }
+      50% { opacity: 0.22; transform: scale(1.7); }
+    }
+
+    @keyframes cursorBlink {
+      0%, 48%, 100% { opacity: 1; }
+      50%, 96% { opacity: 0.12; }
+    }
+
+    @keyframes drawTrace {
+      0%, 100% { stroke-dashoffset: 0; opacity: 0.95; }
+      4% { stroke-dashoffset: 44; opacity: 0.4; }
+      16%, 92% { stroke-dashoffset: 0; opacity: 0.95; }
+    }
+
+    .sq {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: sqWave var(--dur) cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    .px-rev {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: pxReveal var(--dur) cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    .px-rev-y {
+      transform-box: fill-box;
+      transform-origin: center bottom;
+      animation: pxRevealY var(--dur) cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    .sweep {
+      animation: lightSweep var(--dur) ease-in-out infinite;
+    }
+
+    .pulse-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: livePulse 3s ease-in-out infinite;
+    }
+
+    .cursor {
+      animation: cursorBlink 1.25s steps(1, end) infinite;
+    }
+
+    .trace-anim {
+      stroke-dasharray: 44;
+      animation: drawTrace var(--dur) ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+      .sweep { display: none !important; }
+    }
+  
+    
+  </style>
+
+  <g clip-path="url(#soc-github-clip)">
+    <rect width="201" height="80" class="bg"/>
+    <rect width="201" height="80" fill="url(#soc-github-grid)"/>
+
+    <!-- Lightweight Inline Blueprint Header Line (no heavy bar) -->
+    <rect class="sq" x="18" y="15" width="5" height="5" rx="1" fill="var(--border-hi)" style="animation-delay:0.00s"/>
+    <rect class="sq" x="25" y="15" width="5" height="5" rx="1" fill="var(--accent-2)" style="animation-delay:0.09s"/>
+    <rect class="sq" x="32" y="15" width="5" height="5" rx="1" fill="var(--accent)" style="animation-delay:0.18s"/>
+    <text x="44" y="21" font-size="10" class="w7 t2" letter-spacing="0.8">08.1</text>
+    
+    
+
+    <!-- Card Anatomy -->
+    
+      <g transform="translate(18, 34)" style="color:var(--accent);fill:var(--accent)"><path d="M8 1.5a6.5 6.5 0 0 0-2.05 12.67c.32.06.44-.14.44-.31v-1.2c-1.8.39-2.18-.76-2.18-.76-.29-.75-.72-.95-.72-.95-.59-.4.04-.39.04-.39.65.05.99.67.99.67.58.99 1.52.7 1.89.54.06-.42.23-.7.41-.86-1.44-.16-2.95-.72-2.95-3.2 0-.71.25-1.29.67-1.74-.07-.16-.29-.82.06-1.71 0 0 .55-.18 1.8.67a6.2 6.2 0 0 1 3.28 0c1.25-.85 1.8-.67 1.8-.67.35.89.13 1.55.06 1.71.42.45.67 1.03.67 1.74 0 2.49-1.51 3.04-2.96 3.2.23.2.44.6.44 1.21v1.79c0 .17.12.37.45.31A6.5 6.5 0 0 0 8 1.5Z"/></g>
+      <text x="41" y="45" font-size="9.5" class="w7 t3" letter-spacing="0.5">GITHUB</text>
+      <text x="18" y="66" font-size="11" class="w7 t1">@SatyamxAI</text>
+
+      <!-- Tactile Keycap Redirect Arrow -->
+      <rect x="166" y="46" width="22" height="22" rx="4" class="surface-2"/>
+      <g transform="translate(169, 49)" style="color:var(--accent);fill:var(--accent)"><path fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" d="M4.5 11.5L11.5 4.5M5.8 4.5h5.7v5.7"/></g>
+    
+
+    <!-- Specular Light Sweep -->
+    <rect class="sweep" x="0" y="-20" width="160" height="120" fill="url(#soc-github-sweep-grad)"/>
+  </g>
+
+  <!-- Chamfered Frame + Accent Bevel Lines -->
+  <path d="M 8.75 0.75 L 190.25 0.75 L 200.25 10.75 L 200.25 71.25 Q 200.25 79.25 192.25 79.25 L 10.75 79.25 L 0.75 69.25 L 0.75 8.75 Q 0.75 0.75 8.75 0.75 Z" class="frame"/>
+  <path d="M 173 0.75 L 191 0.75 L 200.25 10 L 200.25 26" stroke="var(--accent)" stroke-width="1.6" fill="none" stroke-opacity="0.85"/>
+  <path d="M 0.75 54 L 0.75 70 L 10 79.25 L 28 79.25" stroke="var(--accent-2)" stroke-width="1.4" fill="none" stroke-opacity="0.55"/>
+  <line x1="100.5" y1="0" x2="100.5" y2="7" stroke="var(--accent)" stroke-width="1.5" stroke-opacity="0.6"/>
+       <rect x="98.5" y="5" width="4" height="4" rx="1" fill="var(--accent)"/>
+  <line x1="100.5" y1="73" x2="100.5" y2="80" stroke="var(--accent)" stroke-width="1.5" stroke-opacity="0.6"/>
+       <rect x="98.5" y="71" width="4" height="4" rx="1" fill="var(--accent)"/>
+</svg>

@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="201" height="80" viewBox="0 0 201 80" role="img" aria-labelledby="soc-linkedin-title soc-linkedin-desc">
+  <title id="soc-linkedin-title">LINKEDIN — in/SatyamxAI</title>
+  <desc id="soc-linkedin-desc">Redirect to SatyamxAI LINKEDIN: https://www.linkedin.com/in/SatyamxAI</desc>
+  <defs>
+    <clipPath id="soc-linkedin-clip">
+      <path d="M 8.75 0.75 L 190.25 0.75 L 200.25 10.75 L 200.25 71.25 Q 200.25 79.25 192.25 79.25 L 10.75 79.25 L 0.75 69.25 L 0.75 8.75 Q 0.75 0.75 8.75 0.75 Z"/>
+    </clipPath>
+    <pattern id="soc-linkedin-grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M 11 9.5 v 3 M 9.5 11 h 3" stroke="var(--grid)" stroke-width="0.9"/>
+    </pattern>
+    <linearGradient id="soc-linkedin-sweep-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" class="g-sw-e"/>
+      <stop offset="45%" class="g-sw-m"/>
+      <stop offset="55%" class="g-sw-c"/>
+      <stop offset="100%" class="g-sw-e"/>
+    </linearGradient>
+    
+  </defs>
+  <style>
+    
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:swap;src:url("data:font/woff2;base64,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") format("woff2");}
+
+    :root {
+      --bg: #080B10;
+      --surface: #0F141C;
+      --surface-2: #151D28;
+      --border: #202B3A;
+      --border-hi: #33455C;
+      --grid: #151F2B;
+      --text: #F8FAFC;
+      --text-2: #94A3B8;
+      --text-3: #64748B;
+      --accent: #34D399;
+      --accent-soft: rgba(52, 211, 153, 0.12);
+      --accent-2: #38BDF8;
+      --accent-2-soft: rgba(56, 189, 248, 0.12);
+      --amber: #F59E0B;
+      --amber-soft: rgba(245, 158, 11, 0.13);
+      --violet: #A78BFA;
+      --lang-js: #F1E05A;
+      --lang-css: #8B5CF6;
+      --c0: #141B24;
+      --c1: #0E4429;
+      --c2: #006D32;
+      --c3: #26A641;
+      --c4: #39D353;
+      --sweep-edge: rgba(56, 189, 248, 0);
+      --sweep-mid: rgba(248, 250, 252, 0.06);
+      --sweep-core: rgba(52, 211, 153, 0.11);
+      --dur: 11s;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #FFFFFF;
+        --surface: #F8FAFC;
+        --surface-2: #F1F5F9;
+        --border: #CBD5E1;
+        --border-hi: #64748B;
+        --grid: #E8EEF5;
+        --text: #0F172A;
+        --text-2: #475569;
+        --text-3: #64748B;
+        --accent: #059669;
+        --accent-soft: rgba(5, 150, 105, 0.09);
+        --accent-2: #0284C7;
+        --accent-2-soft: rgba(2, 132, 199, 0.09);
+        --amber: #D97706;
+        --amber-soft: rgba(217, 119, 6, 0.10);
+        --violet: #7C3AED;
+        --lang-js: #CA8A04;
+        --lang-css: #6D28D9;
+        --c0: #EBEDF0;
+        --c1: #9BE9A8;
+        --c2: #40C463;
+        --c3: #30A14E;
+        --c4: #216E39;
+        --sweep-edge: rgba(2, 132, 199, 0);
+        --sweep-mid: rgba(2, 132, 199, 0.06);
+        --sweep-core: rgba(5, 150, 105, 0.09);
+      }
+    }
+
+    svg {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      text-rendering: geometricPrecision;
+      shape-rendering: geometricPrecision;
+    }
+
+    .w4 { font-weight: 400; }
+    .w5 { font-weight: 500; }
+    .w7 { font-weight: 700; }
+
+    .bg { fill: var(--bg); }
+    .surface { fill: var(--surface); stroke: var(--border); stroke-width: 1; }
+    .surface-2 { fill: var(--surface-2); stroke: var(--border); stroke-width: 1; }
+    .frame { fill: none; stroke: var(--border); stroke-width: 1.25; }
+    .divider { stroke: var(--border); stroke-width: 1; }
+    .bevel-acc { stroke: var(--accent); stroke-width: 1.5; fill: none; opacity: 0.75; }
+
+    .t1 { fill: var(--text); }
+    .t2 { fill: var(--text-2); }
+    .t3 { fill: var(--text-3); }
+    .acc { fill: var(--accent); }
+    .acc2 { fill: var(--accent-2); }
+    .amb { fill: var(--amber); }
+    .vio { fill: var(--violet); }
+
+    .c-acc { color: var(--accent); fill: var(--accent); }
+    .c-acc2 { color: var(--accent-2); fill: var(--accent-2); }
+    .c-t2 { color: var(--text-2); fill: var(--text-2); }
+    .c-t3 { color: var(--text-3); fill: var(--text-3); }
+    .c-amb { color: var(--amber); fill: var(--amber); }
+
+    .badge-acc { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 0.75; stroke-opacity: 0.45; }
+    .badge-acc2 { fill: var(--accent-2-soft); stroke: var(--accent-2); stroke-width: 0.75; stroke-opacity: 0.45; }
+    .badge-amb { fill: var(--amber-soft); stroke: var(--amber); stroke-width: 0.75; stroke-opacity: 0.45; }
+
+    .g-sw-e { stop-color: var(--sweep-edge); }
+    .g-sw-m { stop-color: var(--sweep-mid); }
+    .g-sw-c { stop-color: var(--sweep-core); }
+
+    @keyframes sqWave {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      4% { opacity: 0.16; transform: scale(0.7); }
+      11%, 92% { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes pxReveal {
+      0%, 100% { opacity: 1; transform: scaleX(1); }
+      3% { opacity: 0.3; transform: scaleX(0.06); }
+      13%, 93% { opacity: 1; transform: scaleX(1); }
+    }
+
+    @keyframes pxRevealY {
+      0%, 100% { opacity: 1; transform: scaleY(1); }
+      3% { opacity: 0.3; transform: scaleY(0.12); }
+      13%, 93% { opacity: 1; transform: scaleY(1); }
+    }
+
+    @keyframes lightSweep {
+      0%, 24% { opacity: 0; transform: translateX(-240px) skewX(-20deg); }
+      30% { opacity: 1; }
+      48% { opacity: 1; transform: translateX(441px) skewX(-20deg); }
+      52%, 100% { opacity: 0; transform: translateX(441px) skewX(-20deg); }
+    }
+
+    @keyframes livePulse {
+      0%, 100% { opacity: 0.9; transform: scale(1); }
+      50% { opacity: 0.22; transform: scale(1.7); }
+    }
+
+    @keyframes cursorBlink {
+      0%, 48%, 100% { opacity: 1; }
+      50%, 96% { opacity: 0.12; }
+    }
+
+    @keyframes drawTrace {
+      0%, 100% { stroke-dashoffset: 0; opacity: 0.95; }
+      4% { stroke-dashoffset: 44; opacity: 0.4; }
+      16%, 92% { stroke-dashoffset: 0; opacity: 0.95; }
+    }
+
+    .sq {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: sqWave var(--dur) cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    .px-rev {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: pxReveal var(--dur) cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    .px-rev-y {
+      transform-box: fill-box;
+      transform-origin: center bottom;
+      animation: pxRevealY var(--dur) cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    .sweep {
+      animation: lightSweep var(--dur) ease-in-out infinite;
+    }
+
+    .pulse-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: livePulse 3s ease-in-out infinite;
+    }
+
+    .cursor {
+      animation: cursorBlink 1.25s steps(1, end) infinite;
+    }
+
+    .trace-anim {
+      stroke-dasharray: 44;
+      animation: drawTrace var(--dur) ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+      .sweep { display: none !important; }
+    }
+  
+    
+  </style>
+
+  <g clip-path="url(#soc-linkedin-clip)">
+    <rect width="201" height="80" class="bg"/>
+    <rect width="201" height="80" fill="url(#soc-linkedin-grid)"/>
+
+    <!-- Lightweight Inline Blueprint Header Line (no heavy bar) -->
+    <rect class="sq" x="18" y="15" width="5" height="5" rx="1" fill="var(--border-hi)" style="animation-delay:0.00s"/>
+    <rect class="sq" x="25" y="15" width="5" height="5" rx="1" fill="var(--accent-2)" style="animation-delay:0.09s"/>
+    <rect class="sq" x="32" y="15" width="5" height="5" rx="1" fill="var(--accent-2)" style="animation-delay:0.18s"/>
+    <text x="44" y="21" font-size="10" class="w7 t2" letter-spacing="0.8">08.2</text>
+    
+    
+
+    <!-- Card Anatomy -->
+    
+      <g transform="translate(18, 34)" style="color:var(--accent-2);fill:var(--accent-2)"><path d="M2.5 2A1.5 1.5 0 1 0 2.5 5a1.5 1.5 0 0 0 0-3ZM1.3 6.2h2.4V14H1.3V6.2Zm4.1 0h2.3v1.07h.03c.32-.6 1.1-1.24 2.27-1.24 2.43 0 2.88 1.6 2.88 3.68V14h-2.4v-3.8c0-.91-.02-2.07-1.26-2.07-1.27 0-1.46.99-1.46 2V14H5.4V6.2Z"/></g>
+      <text x="41" y="45" font-size="9.5" class="w7 t3" letter-spacing="0.5">LINKEDIN</text>
+      <text x="18" y="66" font-size="11" class="w7 t1">in/SatyamxAI</text>
+
+      <!-- Tactile Keycap Redirect Arrow -->
+      <rect x="166" y="46" width="22" height="22" rx="4" class="surface-2"/>
+      <g transform="translate(169, 49)" style="color:var(--accent-2);fill:var(--accent-2)"><path fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" d="M4.5 11.5L11.5 4.5M5.8 4.5h5.7v5.7"/></g>
+    
+
+    <!-- Specular Light Sweep -->
+    <rect class="sweep" x="0" y="-20" width="160" height="120" fill="url(#soc-linkedin-sweep-grad)"/>
+  </g>
+
+  <!-- Chamfered Frame + Accent Bevel Lines -->
+  <path d="M 8.75 0.75 L 190.25 0.75 L 200.25 10.75 L 200.25 71.25 Q 200.25 79.25 192.25 79.25 L 10.75 79.25 L 0.75 69.25 L 0.75 8.75 Q 0.75 0.75 8.75 0.75 Z" class="frame"/>
+  <path d="M 173 0.75 L 191 0.75 L 200.25 10 L 200.25 26" stroke="var(--accent-2)" stroke-width="1.6" fill="none" stroke-opacity="0.85"/>
+  <path d="M 0.75 54 L 0.75 70 L 10 79.25 L 28 79.25" stroke="var(--accent-2)" stroke-width="1.4" fill="none" stroke-opacity="0.55"/>
+  <line x1="100.5" y1="0" x2="100.5" y2="7" stroke="var(--accent-2)" stroke-width="1.5" stroke-opacity="0.6"/>
+       <rect x="98.5" y="5" width="4" height="4" rx="1" fill="var(--accent-2)"/>
+  <line x1="100.5" y1="73" x2="100.5" y2="80" stroke="var(--accent-2)" stroke-width="1.5" stroke-opacity="0.6"/>
+       <rect x="98.5" y="71" width="4" height="4" rx="1" fill="var(--accent-2)"/>
+</svg>

@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="201" height="80" viewBox="0 0 201 80" role="img" aria-labelledby="soc-instagram-title soc-instagram-desc">
+  <title id="soc-instagram-title">INSTAGRAM — @sn_satyam_</title>
+  <desc id="soc-instagram-desc">Redirect to SatyamxAI INSTAGRAM: https://www.instagram.com/sn_satyam_</desc>
+  <defs>
+    <clipPath id="soc-instagram-clip">
+      <path d="M 8.75 0.75 L 190.25 0.75 L 200.25 10.75 L 200.25 71.25 Q 200.25 79.25 192.25 79.25 L 10.75 79.25 L 0.75 69.25 L 0.75 8.75 Q 0.75 0.75 8.75 0.75 Z"/>
+    </clipPath>
+    <pattern id="soc-instagram-grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M 11 9.5 v 3 M 9.5 11 h 3" stroke="var(--grid)" stroke-width="0.9"/>
+    </pattern>
+    <linearGradient id="soc-instagram-sweep-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" class="g-sw-e"/>
+      <stop offset="45%" class="g-sw-m"/>
+      <stop offset="55%" class="g-sw-c"/>
+      <stop offset="100%" class="g-sw-e"/>
+    </linearGradient>
+    
+  </defs>
+  <style>
+    
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:swap;src:url("data:font/woff2;base64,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") format("woff2");}
+
+    :root {
+      --bg: #080B10;
+      --surface: #0F141C;
+      --surface-2: #151D28;
+      --border: #202B3A;
+      --border-hi: #33455C;
+      --grid: #151F2B;
+      --text: #F8FAFC;
+      --text-2: #94A3B8;
+      --text-3: #64748B;
+      --accent: #34D399;
+      --accent-soft: rgba(52, 211, 153, 0.12);
+      --accent-2: #38BDF8;
+      --accent-2-soft: rgba(56, 189, 248, 0.12);
+      --amber: #F59E0B;
+      --amber-soft: rgba(245, 158, 11, 0.13);
+      --violet: #A78BFA;
+      --lang-js: #F1E05A;
+      --lang-css: #8B5CF6;
+      --c0: #141B24;
+      --c1: #0E4429;
+      --c2: #006D32;
+      --c3: #26A641;
+      --c4: #39D353;
+      --sweep-edge: rgba(56, 189, 248, 0);
+      --sweep-mid: rgba(248, 250, 252, 0.06);
+      --sweep-core: rgba(52, 211, 153, 0.11);
+      --dur: 11s;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #FFFFFF;
+        --surface: #F8FAFC;
+        --surface-2: #F1F5F9;
+        --border: #CBD5E1;
+        --border-hi: #64748B;
+        --grid: #E8EEF5;
+        --text: #0F172A;
+        --text-2: #475569;
+        --text-3: #64748B;
+        --accent: #059669;
+        --accent-soft: rgba(5, 150, 105, 0.09);
+        --accent-2: #0284C7;
+        --accent-2-soft: rgba(2, 132, 199, 0.09);
+        --amber: #D97706;
+        --amber-soft: rgba(217, 119, 6, 0.10);
+        --violet: #7C3AED;
+        --lang-js: #CA8A04;
+        --lang-css: #6D28D9;
+        --c0: #EBEDF0;
+        --c1: #9BE9A8;
+        --c2: #40C463;
+        --c3: #30A14E;
+        --c4: #216E39;
+        --sweep-edge: rgba(2, 132, 199, 0);
+        --sweep-mid: rgba(2, 132, 199, 0.06);
+        --sweep-core: rgba(5, 150, 105, 0.09);
+      }
+    }
+
+    svg {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      text-rendering: geometricPrecision;
+      shape-rendering: geometricPrecision;
+    }
+
+    .w4 { font-weight: 400; }
+    .w5 { font-weight: 500; }
+    .w7 { font-weight: 700; }
+
+    .bg { fill: var(--bg); }
+    .surface { fill: var(--surface); stroke: var(--border); stroke-width: 1; }
+    .surface-2 { fill: var(--surface-2); stroke: var(--border); stroke-width: 1; }
+    .frame { fill: none; stroke: var(--border); stroke-width: 1.25; }
+    .divider { stroke: var(--border); stroke-width: 1; }
+    .bevel-acc { stroke: var(--accent); stroke-width: 1.5; fill: none; opacity: 0.75; }
+
+    .t1 { fill: var(--text); }
+    .t2 { fill: var(--text-2); }
+    .t3 { fill: var(--text-3); }
+    .acc { fill: var(--accent); }
+    .acc2 { fill: var(--accent-2); }
+    .amb { fill: var(--amber); }
+    .vio { fill: var(--violet); }
+
+    .c-acc { color: var(--accent); fill: var(--accent); }
+    .c-acc2 { color: var(--accent-2); fill: var(--accent-2); }
+    .c-t2 { color: var(--text-2); fill: var(--text-2); }
+    .c-t3 { color: var(--text-3); fill: var(--text-3); }
+    .c-amb { color: var(--amber); fill: var(--amber); }
+
+    .badge-acc { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 0.75; stroke-opacity: 0.45; }
+    .badge-acc2 { fill: var(--accent-2-soft); stroke: var(--accent-2); stroke-width: 0.75; stroke-opacity: 0.45; }
+    .badge-amb { fill: var(--amber-soft); stroke: var(--amber); stroke-width: 0.75; stroke-opacity: 0.45; }
+
+    .g-sw-e { stop-color: var(--sweep-edge); }
+    .g-sw-m { stop-color: var(--sweep-mid); }
+    .g-sw-c { stop-color: var(--sweep-core); }
+
+    @keyframes sqWave {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      4% { opacity: 0.16; transform: scale(0.7); }
+      11%, 92% { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes pxReveal {
+      0%, 100% { opacity: 1; transform: scaleX(1); }
+      3% { opacity: 0.3; transform: scaleX(0.06); }
+      13%, 93% { opacity: 1; transform: scaleX(1); }
+    }
+
+    @keyframes pxRevealY {
+      0%, 100% { opacity: 1; transform: scaleY(1); }
+      3% { opacity: 0.3; transform: scaleY(0.12); }
+      13%, 93% { opacity: 1; transform: scaleY(1); }
+    }
+
+    @keyframes lightSweep {
+      0%, 24% { opacity: 0; transform: translateX(-240px) skewX(-20deg); }
+      30% { opacity: 1; }
+      48% { opacity: 1; transform: translateX(441px) skewX(-20deg); }
+      52%, 100% { opacity: 0; transform: translateX(441px) skewX(-20deg); }
+    }
+
+    @keyframes livePulse {
+      0%, 100% { opacity: 0.9; transform: scale(1); }
+      50% { opacity: 0.22; transform: scale(1.7); }
+    }
+
+    @keyframes cursorBlink {
+      0%, 48%, 100% { opacity: 1; }
+      50%, 96% { opacity: 0.12; }
+    }
+
+    @keyframes drawTrace {
+      0%, 100% { stroke-dashoffset: 0; opacity: 0.95; }
+      4% { stroke-dashoffset: 44; opacity: 0.4; }
+      16%, 92% { stroke-dashoffset: 0; opacity: 0.95; }
+    }
+
+    .sq {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: sqWave var(--dur) cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    .px-rev {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: pxReveal var(--dur) cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    .px-rev-y {
+      transform-box: fill-box;
+      transform-origin: center bottom;
+      animation: pxRevealY var(--dur) cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    .sweep {
+      animation: lightSweep var(--dur) ease-in-out infinite;
+    }
+
+    .pulse-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: livePulse 3s ease-in-out infinite;
+    }
+
+    .cursor {
+      animation: cursorBlink 1.25s steps(1, end) infinite;
+    }
+
+    .trace-anim {
+      stroke-dasharray: 44;
+      animation: drawTrace var(--dur) ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+      .sweep { display: none !important; }
+    }
+  
+    
+  </style>
+
+  <g clip-path="url(#soc-instagram-clip)">
+    <rect width="201" height="80" class="bg"/>
+    <rect width="201" height="80" fill="url(#soc-instagram-grid)"/>
+
+    <!-- Lightweight Inline Blueprint Header Line (no heavy bar) -->
+    <rect class="sq" x="18" y="15" width="5" height="5" rx="1" fill="var(--border-hi)" style="animation-delay:0.00s"/>
+    <rect class="sq" x="25" y="15" width="5" height="5" rx="1" fill="var(--accent-2)" style="animation-delay:0.09s"/>
+    <rect class="sq" x="32" y="15" width="5" height="5" rx="1" fill="var(--violet)" style="animation-delay:0.18s"/>
+    <text x="44" y="21" font-size="10" class="w7 t2" letter-spacing="0.8">08.4</text>
+    
+    
+
+    <!-- Card Anatomy -->
+    
+      <g transform="translate(18, 34)" style="color:var(--violet);fill:var(--violet)"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" d="M4.8 2h6.4A2.8 2.8 0 0 1 14 4.8v6.4a2.8 2.8 0 0 1-2.8 2.8H4.8A2.8 2.8 0 0 1 2 11.2V4.8A2.8 2.8 0 0 1 4.8 2Zm3.2 8.7a2.7 2.7 0 1 0 0-5.4 2.7 2.7 0 0 0 0 5.4Z"/><circle cx="11.4" cy="4.6" r="0.75"/></g>
+      <text x="41" y="45" font-size="9.5" class="w7 t3" letter-spacing="0.5">INSTAGRAM</text>
+      <text x="18" y="66" font-size="11" class="w7 t1">@sn_satyam_</text>
+
+      <!-- Tactile Keycap Redirect Arrow -->
+      <rect x="166" y="46" width="22" height="22" rx="4" class="surface-2"/>
+      <g transform="translate(169, 49)" style="color:var(--violet);fill:var(--violet)"><path fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" d="M4.5 11.5L11.5 4.5M5.8 4.5h5.7v5.7"/></g>
+    
+
+    <!-- Specular Light Sweep -->
+    <rect class="sweep" x="0" y="-20" width="160" height="120" fill="url(#soc-instagram-sweep-grad)"/>
+  </g>
+
+  <!-- Chamfered Frame + Accent Bevel Lines -->
+  <path d="M 8.75 0.75 L 190.25 0.75 L 200.25 10.75 L 200.25 71.25 Q 200.25 79.25 192.25 79.25 L 10.75 79.25 L 0.75 69.25 L 0.75 8.75 Q 0.75 0.75 8.75 0.75 Z" class="frame"/>
+  <path d="M 173 0.75 L 191 0.75 L 200.25 10 L 200.25 26" stroke="var(--violet)" stroke-width="1.6" fill="none" stroke-opacity="0.85"/>
+  <path d="M 0.75 54 L 0.75 70 L 10 79.25 L 28 79.25" stroke="var(--accent-2)" stroke-width="1.4" fill="none" stroke-opacity="0.55"/>
+  <line x1="100.5" y1="0" x2="100.5" y2="7" stroke="var(--violet)" stroke-width="1.5" stroke-opacity="0.6"/>
+       <rect x="98.5" y="5" width="4" height="4" rx="1" fill="var(--violet)"/>
+  <line x1="100.5" y1="73" x2="100.5" y2="80" stroke="var(--violet)" stroke-width="1.5" stroke-opacity="0.6"/>
+       <rect x="98.5" y="71" width="4" height="4" rx="1" fill="var(--violet)"/>
+</svg>

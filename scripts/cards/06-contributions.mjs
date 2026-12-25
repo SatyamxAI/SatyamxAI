@@ -1,4 +1,4 @@
-import { esc, ICONS, renderCardShell } from '../svg-theme.mjs';
+import { esc, ICONS, renderBlueprintShell } from '../svg-theme.mjs';
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
@@ -13,12 +13,12 @@ function levelClass(count) {
 export function renderContributionsCard(data) {
   const { calendar, stats } = data;
   const weeks = calendar.weeks.slice(-53);
-  const startX = 64;
-  const startY = 136;
-  const cell = 11;
-  const step = 14;
+  const startX = 250;
+  const startY = 68;
+  const cell = 8.6;
+  const stepX = 10.6;
+  const stepY = 13;
 
-  // Month labels above week columns
   const monthLabels = [];
   let lastMonth = -1;
   let lastLabelX = -100;
@@ -26,85 +26,35 @@ export function renderContributionsCard(data) {
     const firstDay = w.contributionDays[0];
     if (!firstDay) return;
     const m = Number(firstDay.date.slice(5, 7)) - 1;
-    const lx = startX + wi * step;
+    const lx = startX + wi * stepX;
     if (m !== lastMonth) {
       if (lx - lastLabelX >= 28) {
-        monthLabels.push(`<text x="${lx}" y="127" font-size="9" class="w5 t3">${MONTHS[m]}</text>`);
+        monthLabels.push(`<text x="${lx.toFixed(1)}" y="56" font-size="8.5" class="w5 t3">${MONTHS[m]}</text>`);
         lastLabelX = lx;
       }
       lastMonth = m;
     }
   });
 
-  // Heatmap squares with sequenced column-by-column reveal
   const cellsSvg = [];
   weeks.forEach((w, wi) => {
-    const x = startX + wi * step;
+    const x = (startX + wi * stepX).toFixed(1);
     w.contributionDays.forEach((d) => {
       const di = d.weekday ?? 0;
-      const y = startY + di * step;
+      const y = (startY + di * stepY).toFixed(1);
       const cls = levelClass(d.contributionCount);
-      const delay = (wi * 0.042 + di * 0.025).toFixed(2);
+      const delay = (wi * 0.04 + di * 0.025).toFixed(2);
       cellsSvg.push(
-        `<rect class="sq hc ${cls}" x="${x}" y="${y}" width="${cell}" height="${cell}" rx="2.5" style="animation-delay:${delay}s"/>`
+        `<rect class="sq ${cls}" x="${x}" y="${y}" width="${cell}" height="${cell}" rx="2" style="animation-delay:${delay}s"/>`
       );
     });
   });
 
-  // 4 Top Telemetry Cards
-  const kpis = [
-    {
-      label: 'PAST 12 MONTHS',
-      val: String(stats.pastYearContributions),
-      sub: `${stats.pastYearCommits} commits · ${stats.pastYearRestricted} priv`,
-      tone: 'accent',
-      icon: ICONS.commit,
-    },
-    {
-      label: 'LONGEST STREAK',
-      val: `${stats.longestStreak.length} days`,
-      sub: `${stats.longestStreak.start.slice(5)} -> ${stats.longestStreak.end.slice(5)} · ${stats.longestStreak.contributions} total`,
-      tone: 'amber',
-      icon: ICONS.flame,
-    },
-    {
-      label: 'CURRENT STREAK',
-      val: `${stats.currentStreak.length} day`,
-      sub: `Last active ${stats.currentStreak.end.slice(5)} · ${stats.currentStreak.contributions} total`,
-      tone: 'accent-2',
-      icon: ICONS.flame,
-    },
-    {
-      label: 'PEAK DAY',
-      val: `${stats.bestDay.count}/day`,
-      sub: `${stats.bestDay.date} · ${stats.activeDaysPastYear}d active`,
-      tone: 'violet',
-      icon: ICONS.star,
-    },
-  ];
-
-  const kpiW = 190;
-  const kpiGap = 12;
-  const kpisSvg = kpis
-    .map((k, idx) => {
-      const x = 22 + idx * (kpiW + kpiGap);
-      return `
-        <g>
-          <rect x="${x}" y="48" width="${kpiW}" height="60" rx="7" class="surface tile-focus" style="animation-delay:${(idx * 2.8).toFixed(1)}s"/>
-          <g transform="translate(${x + 11}, 56) scale(0.75)" style="color:var(--${k.tone});fill:var(--${k.tone})">${k.icon}</g>
-          <text x="${x + 28}" y="65" font-size="8.5" class="w7 t3" letter-spacing="0.4">${esc(k.label)}</text>
-          <text x="${x + 12}" y="84" font-size="15" class="w7" fill="var(--${k.tone})">${esc(k.val)}</text>
-          <text x="${x + 12}" y="99" font-size="8.5" class="w4 t3">${esc(k.sub)}</text>
-        </g>`;
-    })
-    .join('');
-
-  // Legend squares
-  const legendLevels = ['var(--c0)', 'var(--c1)', 'var(--c2)', 'var(--c3)', 'var(--c4)'];
+  const legendLevels = ['l0', 'l1', 'l2', 'l3', 'l4'];
   const legendSvg = legendLevels
     .map(
-      (c, i) =>
-        `<rect class="sq" x="${722 + i * 14}" y="248" width="10" height="10" rx="2" fill="${c}" style="animation-delay:${(2.1 + i * 0.1).toFixed(2)}s"/>`
+      (cls, i) =>
+        `<rect class="sq ${cls}" x="${700 + i * 12}" y="179" width="9" height="9" rx="2" style="animation-delay:${(2.1 + i * 0.09).toFixed(2)}s"/>`
     )
     .join('');
 
@@ -112,33 +62,55 @@ export function renderContributionsCard(data) {
   const windowEnd = weeks[weeks.length - 1]?.contributionDays?.slice(-1)?.[0]?.date || calendar.endedAt;
 
   const body = `
-    ${kpisSvg}
+    <!-- Left Streak Monolith -->
+    <text x="22" y="50" font-size="8.5" class="w7 t3" letter-spacing="0.5">PAST 12 MONTHS</text>
+    <text x="22" y="76" font-size="25" class="w7 acc">${stats.pastYearContributions}</text>
+    <text x="22" y="90" font-size="9" class="w4 t2">${stats.pastYearCommits} commits · ${stats.pastYearRestricted} priv</text>
 
-    <!-- Heatmap Panel -->
-    <rect x="22" y="116" width="796" height="124" rx="8" class="surface"/>
+    <line x1="22" y1="101" x2="202" y2="101" class="divider"/>
+
+    <text x="22" y="117" font-size="8.5" class="w7 t3">LONGEST</text>
+    <text x="22" y="135" font-size="14" class="w7 amb">${stats.longestStreak.length} days</text>
+    <text x="22" y="148" font-size="8.5" class="w4 t3">${esc(stats.longestStreak.start.slice(5))} -> ${esc(stats.longestStreak.end.slice(5))}</text>
+
+    <text x="116" y="117" font-size="8.5" class="w7 t3">CURRENT</text>
+    <text x="116" y="135" font-size="14" class="w7 acc2">${stats.currentStreak.length} day</text>
+    <text x="116" y="148" font-size="8.5" class="w4 t3">${esc(stats.currentStreak.end.slice(5))} · ${stats.currentStreak.contributions}c</text>
+
+    <line x1="22" y1="158" x2="202" y2="158" class="divider"/>
+
+    <text x="22" y="174" font-size="8.5" class="w7 t3">PEAK OUTPUT</text>
+    <text x="22" y="191" font-size="12" class="w7 vio">${stats.bestDay.count}/day</text>
+    <text x="202" y="191" font-size="8.5" class="w4 t3" text-anchor="end">${esc(stats.bestDay.date)}</text>
+
+    <!-- Vertical Bus Separator -->
+    <line x1="216" y1="36" x2="216" y2="196" class="divider"/>
+
+    <!-- Right 53-Week Matrix -->
     ${monthLabels.join('\n    ')}
-    <text x="34" y="${startY + 1 * step + 9}" font-size="8.5" class="w5 t3">Mon</text>
-    <text x="34" y="${startY + 3 * step + 9}" font-size="8.5" class="w5 t3">Wed</text>
-    <text x="34" y="${startY + 5 * step + 9}" font-size="8.5" class="w5 t3">Fri</text>
+    <text x="230" y="${startY + 1 * stepY + 7}" font-size="8.5" class="w5 t3">M</text>
+    <text x="230" y="${startY + 3 * stepY + 7}" font-size="8.5" class="w5 t3">W</text>
+    <text x="230" y="${startY + 5 * stepY + 7}" font-size="8.5" class="w5 t3">F</text>
 
     ${cellsSvg.join('\n    ')}
 
-    <!-- Legend -->
-    <text x="24" y="256" font-size="9" class="w4 t3">Includes ${stats.pastYearRestricted} private contributions · ${stats.pastYearRepos} repos created</text>
-    <text x="714" y="256" font-size="9" class="w4 t3" text-anchor="end">Less</text>
+    <!-- Heatmap Footer -->
+    <text x="250" y="187" font-size="8.5" class="w4 t3">${stats.activeDaysPastYear} active days · ${stats.pastYearRepos} repos created</text>
+    <text x="692" y="187" font-size="8.5" class="w4 t3" text-anchor="end">Less</text>
     ${legendSvg}
-    <text x="796" y="256" font-size="9" class="w4 t3">More</text>
+    <text x="764" y="187" font-size="8.5" class="w4 t3">More</text>
+    <g class="c-t3" transform="translate(804, 178) scale(0.8)">${ICONS.arrowUpRight}</g>
   `;
 
-  return renderCardShell({
+  return renderBlueprintShell({
     id: 'contributions',
     width: 840,
-    height: 274,
+    height: 214,
     durationSec: 14,
-    moduleTag: '06 / CONTRIBUTION CALENDAR & STREAK',
-    metaTag: `53 WEEKS · ${windowStart} -> ${windowEnd}`,
+    tag: '06 // CONTRIBUTION MATRIX & STREAK',
+    meta: `53W: ${windowStart} -> ${windowEnd}`,
     title: 'Contribution Calendar and Streak — SatyamxAI',
-    desc: `GitHub contribution calendar showing ${stats.pastYearContributions} contributions over the past year, longest streak of ${stats.longestStreak.length} days, and current streak of ${stats.currentStreak.length} day.`,
+    desc: `Contribution monolith and 53-week GitHub matrix: ${stats.pastYearContributions} contributions in past year, ${stats.longestStreak.length}-day longest streak, ${stats.currentStreak.length}-day current streak.`,
     hasTopBus: true,
     hasBottomBus: true,
     styleExtra: `

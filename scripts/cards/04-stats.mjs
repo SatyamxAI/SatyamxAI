@@ -1,90 +1,70 @@
-import { esc, renderCardShell } from '../svg-theme.mjs';
+import { esc, ICONS, renderBlueprintShell } from '../svg-theme.mjs';
 
 export function renderStatsCard(data) {
   const { stats } = data;
-
-  const tiles = [
-    {
-      label: 'ALL-TIME CONTRIBS',
-      value: String(stats.allTimeContributions),
-      sub: `${stats.pastYearContributions} in 12m · ${stats.activeDaysAllTime}d active`,
-      tone: 'accent',
-    },
-    {
-      label: 'REPOSITORIES',
-      value: String(stats.totalRepos),
-      sub: `${stats.originalRepos} own · ${stats.forkRepos} forks · ${stats.privateRepos} priv`,
-      tone: 'accent-2',
-    },
-    {
-      label: 'OWN COMMITS',
-      value: String(stats.originalCommits),
-      sub: stats.forkAuthoredNote || 'default branches',
-      tone: 'amber',
-    },
-    {
-      label: 'STARS & REACH',
-      value: String(stats.totalStars),
-      sub: `${data.user.followers} follower · ${data.user.starredCount} starred`,
-      tone: 'violet',
-    },
-  ];
-
-  const tileW = 181;
-  const tileH = 74;
-  const tilesSvg = tiles
-    .map((t, idx) => {
-      const col = idx % 2;
-      const row = Math.floor(idx / 2);
-      const x = 20 + col * (tileW + 12);
-      const y = 52 + row * (tileH + 10);
-      const d = (idx * 0.22).toFixed(2);
-      return `
-        <g>
-          <rect x="${x}" y="${y}" width="${tileW}" height="${tileH}" rx="8" class="surface tile-focus" style="animation-delay:${(idx * 2.3).toFixed(1)}s"/>
-          <text x="${x + 12}" y="${y + 18}" font-size="9" class="w7 t3" letter-spacing="0.5">${esc(t.label)}</text>
-          <rect class="sq" x="${x + tileW - 18}" y="${y + 11}" width="5" height="5" rx="1" fill="var(--${t.tone})" style="animation-delay:${d}s"/>
-          <rect class="sq" x="${x + tileW - 25}" y="${y + 11}" width="5" height="5" rx="1" fill="var(--border-hi)" style="animation-delay:${(Number(d) + 0.08).toFixed(2)}s"/>
-          <text x="${x + 12}" y="${y + 46}" font-size="24" class="w7" fill="var(--${t.tone})">${esc(t.value)}</text>
-          <text x="${x + 12}" y="${y + 63}" font-size="9" class="w4 t2">${esc(t.sub)}</text>
-        </g>`;
-    })
-    .join('');
-
-  // Yearly velocity bar strip
   const years = Object.entries(stats.yearlyContributions).sort((a, b) => a[0].localeCompare(b[0]));
   const maxY = Math.max(...years.map(([, v]) => v), 1);
-  const yearColsSvg = years
-    .map(([yr, count], idx) => {
-      const x = 32 + idx * 89;
-      const maxW = 76;
-      const barW = Math.max(4, Math.round((count / maxW) * 0 + (count / maxY) * 76));
-      const tone = idx === years.length - 1 ? 'accent' : idx === years.length - 2 ? 'accent-2' : 'text-3';
+
+  // Pixel equalizer matrix: 4 years x 6 pixel blocks tall
+  const eqSvg = years
+    .map(([yr, count], yi) => {
+      const colX = 28 + yi * 92;
+      const blocks = Math.max(1, Math.round((count / maxY) * 6));
+      const tone = yi === years.length - 1 ? 'accent' : yi === years.length - 2 ? 'accent-2' : 'text-3';
+      const cells = [];
+      for (let b = 0; b < 6; b++) {
+        const active = b < blocks;
+        const cy = 216 - b * 6.5;
+        cells.push(
+          `<rect class="sq" x="${colX}" y="${cy.toFixed(1)}" width="66" height="4.5" rx="1.2" fill="${active ? `var(--${tone})` : 'var(--surface-2)'}" opacity="${active ? '1' : '0.45'}" style="animation-delay:${(yi * 0.16 + b * 0.05).toFixed(2)}s"/>`
+        );
+      }
       return `
         <g>
-          <text x="${x}" y="232" font-size="9" class="w5 t3">${esc(yr)}</text>
-          <text x="${x + 76}" y="232" font-size="9.5" class="w7 t1" text-anchor="end">${count}</text>
-          <rect x="${x}" y="237" width="76" height="5" rx="2" fill="var(--surface-2)"/>
-          <rect class="px-rev" x="${x}" y="237" width="${barW}" height="5" rx="2" fill="var(--${tone})" style="animation-delay:${(idx * 0.16).toFixed(2)}s"/>
+          ${cells.join('\n          ')}
+          <text x="${colX}" y="236" font-size="9.5" class="w5 t3">${esc(yr)}</text>
+          <text x="${colX + 66}" y="236" font-size="10" class="w7 t1" text-anchor="end">${count}</text>
         </g>`;
     })
     .join('');
 
   const body = `
-    ${tilesSvg}
-    <rect x="20" y="216" width="374" height="36" rx="7" class="surface"/>
-    ${yearColsSvg}
+    <!-- Top Primary Counters -->
+    <text x="22" y="54" font-size="9" class="w7 t3" letter-spacing="0.5">ALL-TIME CONTRIBS</text>
+    <text x="22" y="84" font-size="28" class="w7 acc">${stats.allTimeContributions}</text>
+    <text x="22" y="100" font-size="9" class="w4 t2">${stats.pastYearContributions} past 12m · ${stats.activeDaysAllTime}d active</text>
+
+    <line x1="207" y1="42" x2="207" y2="146" class="divider"/>
+
+    <text x="224" y="54" font-size="9" class="w7 t3" letter-spacing="0.5">OWN COMMITS</text>
+    <text x="224" y="84" font-size="28" class="w7 amb">${stats.originalCommits}</text>
+    <text x="224" y="100" font-size="9" class="w4 t2">${esc(stats.forkAuthoredNote)}</text>
+
+    <line x1="22" y1="112" x2="392" y2="112" class="divider"/>
+
+    <!-- Secondary Counters -->
+    <text x="22" y="130" font-size="9" class="w7 t3">REPOSITORIES</text>
+    <text x="22" y="147" font-size="15" class="w7 acc2">${stats.totalRepos} <tspan font-size="9.5" class="w4 t2">(${stats.originalRepos} own · ${stats.privateRepos} priv)</tspan></text>
+
+    <text x="224" y="130" font-size="9" class="w7 t3">STARS &amp; REACH</text>
+    <text x="224" y="147" font-size="15" class="w7 vio">${stats.totalStars} <tspan font-size="9.5" class="w4 t2">stars · ${data.user.starredCount} starred</tspan></text>
+
+    <line x1="22" y1="158" x2="392" y2="158" class="divider"/>
+    <text x="22" y="172" font-size="8.5" class="w7 t3" letter-spacing="0.5">YEARLY OUTPUT MATRIX</text>
+    <g class="c-t3" transform="translate(380, 162) scale(0.8)">${ICONS.arrowUpRight}</g>
+
+    ${eqSvg}
   `;
 
-  return renderCardShell({
+  return renderBlueprintShell({
     id: 'stats',
     width: 414,
-    height: 268,
+    height: 254,
     durationSec: 11,
-    moduleTag: '04 / GITHUB STATS',
-    metaTag: 'VERIFIED API v4',
+    tag: '04 // GITHUB STATS',
+    meta: 'API v4',
     title: 'GitHub Statistics — SatyamxAI',
-    desc: `Real GitHub account metrics for SatyamxAI: ${stats.allTimeContributions} all-time contributions, ${stats.totalRepos} repositories (${stats.originalRepos} original), ${stats.originalCommits} commits, and ${stats.totalStars} stars.`,
+    desc: `Account statistics for SatyamxAI: ${stats.allTimeContributions} all-time contributions, ${stats.originalCommits} original commits, ${stats.totalRepos} repositories, and ${stats.totalStars} stars.`,
     hasTopBus: true,
     hasBottomBus: true,
     body,
