@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="244" viewBox="0 0 840 244" role="img" aria-labelledby="stack-title stack-desc">
-  <title id="stack-title">Technology Stack — Based on Repository Analysis</title>
-  <desc id="stack-desc">Hardware pinout-style specification of verified technologies extracted from SatyamxAI repository manifests.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="238" viewBox="0 0 840 238" role="img" aria-labelledby="stack-title stack-desc">
+  <title id="stack-title">Technical Stack — Python, AI/ML, Web/Backend &amp; IT Systems</title>
+  <desc id="stack-desc">Verified technical skills across AI/ML and Vision, Web and Backend, Databases and Cloud, and IT/Core Tools.</desc>
   <defs>
     <clipPath id="stack-clip">
-      <path d="M 8.75 0.75 L 825.25 0.75 L 839.25 14.75 L 839.25 235.25 Q 839.25 243.25 831.25 243.25 L 14.75 243.25 L 0.75 229.25 L 0.75 8.75 Q 0.75 0.75 8.75 0.75 Z"/>
+      <path d="M 8.75 0.75 L 825.25 0.75 L 839.25 14.75 L 839.25 229.25 Q 839.25 237.25 831.25 237.25 L 14.75 237.25 L 0.75 223.25 L 0.75 8.75 Q 0.75 0.75 8.75 0.75 Z"/>
     </clipPath>
     <pattern id="stack-grid" width="22" height="22" patternUnits="userSpaceOnUse">
       <path d="M 11 9.5 v 3 M 9.5 11 h 3" stroke="var(--grid)" stroke-width="0.9"/>
@@ -18,9 +18,9 @@
   </defs>
   <style>
     
-    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:swap;src:url("data:font/woff2;base64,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") format("woff2");}
-@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:500;font-display:swap;src:url("data:font/woff2;base64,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") format("woff2");}
-@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:swap;src:url("data:font/woff2;base64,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") format("woff2");}
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:swap;src:url("data:font/woff2;base64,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") format("woff2");}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:500;font-display:swap;src:url("data:font/woff2;base64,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") format("woff2");}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:swap;src:url("data:font/woff2;base64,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") format("woff2");}
 
     :root {
       --bg: #080B10;
@@ -212,194 +212,202 @@
   </style>
 
   <g clip-path="url(#stack-clip)">
-    <rect width="840" height="244" class="bg"/>
-    <rect width="840" height="244" fill="url(#stack-grid)"/>
+    <rect width="840" height="238" class="bg"/>
+    <rect width="840" height="238" fill="url(#stack-grid)"/>
 
     <!-- Lightweight Inline Blueprint Header Line (no heavy bar) -->
     <rect class="sq" x="18" y="15" width="5" height="5" rx="1" fill="var(--border-hi)" style="animation-delay:0.00s"/>
     <rect class="sq" x="25" y="15" width="5" height="5" rx="1" fill="var(--accent-2)" style="animation-delay:0.09s"/>
     <rect class="sq" x="32" y="15" width="5" height="5" rx="1" fill="var(--accent)" style="animation-delay:0.18s"/>
-    <text x="44" y="21" font-size="10" class="w7 t2" letter-spacing="0.8">03 // TECHNOLOGY STACK (MANIFEST PINOUT)</text>
-    <text x="816" y="21" font-size="9.5" class="w5 t3" text-anchor="end">EXTRACTED FROM GRADLE · PIP · NPM · PUBSPEC</text>
-    
+    <text x="44" y="21" font-size="10" class="w7 t2" letter-spacing="0.8">03 // TECHNICAL STACK</text>
+    <text x="800" y="21" font-size="9.5" class="w5 t3" text-anchor="end">RESUME + AUTO REPO MANIFEST SCAN</text>
+    <g transform="translate(807, 10.5) scale(0.88)" style="color:var(--accent);fill:var(--accent)"><path fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" d="M4.5 11.5L11.5 4.5M5.8 4.5h5.7v5.7"/></g>
 
     <!-- Card Anatomy -->
     
         <g>
-          <g transform="translate(22, 55)" style="color:var(--accent);fill:var(--accent)"><rect x="4" y="1.7" width="8" height="12.6" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path stroke="currentColor" stroke-width="1.4" stroke-linecap="round" d="M6.8 11.8h2.4"/></g>
-          <text x="45" y="63" font-size="10.5" class="w7 t1" letter-spacing="0.4">MOBILE &amp; ANDROID</text>
-          <text x="45" y="76" font-size="9" class="w4 t3">Vanishly · VEIL · Studify</text>
-          <rect class="sq" x="198" y="60" width="5.5" height="5.5" rx="1" fill="var(--accent)" style="animation-delay:0.00s"/>
-          <rect class="sq" x="206" y="60" width="5.5" height="5.5" rx="1" fill="var(--accent)" style="animation-delay:0.07s"/>
-          <rect class="sq" x="214" y="60" width="5.5" height="5.5" rx="1" fill="var(--accent)" style="animation-delay:0.14s"/>
-          <rect class="sq" x="222" y="60" width="5.5" height="5.5" rx="1" fill="var(--accent)" style="animation-delay:0.21s"/>
-          <rect class="sq" x="230" y="60" width="5.5" height="5.5" rx="1" fill="var(--accent)" style="animation-delay:0.28s"/>
-          <line x1="242" y1="50" x2="242" y2="78" class="divider"/>
+          <g transform="translate(22, 52)" style="color:var(--accent);fill:var(--accent)"><rect x="3.5" y="3.5" width="9" height="9" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.35"/><path stroke="currentColor" stroke-width="1.35" stroke-linecap="round" d="M6 1.5v2m4-2v2m-4 9v2m4-2v2M1.5 6h2m-2 4h2m9-4h2m-2 4h2"/></g>
+          <text x="45" y="60" font-size="10.5" class="w7 t1" letter-spacing="0.4">AI / ML &amp; VISION</text>
+          <text x="45" y="73" font-size="9" class="w4 t3">OpenAI · YOLOv8 · OCR · LLMs</text>
+          <rect class="sq" x="200" y="57" width="5.5" height="5.5" rx="1" fill="var(--accent)" style="animation-delay:0.00s"/>
+          <rect class="sq" x="208" y="57" width="5.5" height="5.5" rx="1" fill="var(--accent)" style="animation-delay:0.07s"/>
+          <rect class="sq" x="216" y="57" width="5.5" height="5.5" rx="1" fill="var(--accent)" style="animation-delay:0.14s"/>
+          <rect class="sq" x="224" y="57" width="5.5" height="5.5" rx="1" fill="var(--accent)" style="animation-delay:0.21s"/>
+          <rect class="sq" x="232" y="57" width="5.5" height="5.5" rx="1" fill="var(--accent)" style="animation-delay:0.28s"/>
+          <line x1="244" y1="48" x2="244" y2="75" class="divider"/>
           
-          <g transform="translate(250, 53)">
-            <rect width="49" height="21" rx="4" class="surface-2"/>
-            <text x="7" y="14" font-size="9.5" class="w5 t1">Kotlin</text>
-          </g>
-          <g transform="translate(305, 53)">
-            <rect width="100" height="21" rx="4" class="surface-2"/>
-            <text x="7" y="14" font-size="9.5" class="w5 t1">Jetpack Compose</text>
-          </g>
-          <g transform="translate(411, 53)">
-            <rect width="72" height="21" rx="4" class="surface-2"/>
-            <text x="7" y="14" font-size="9.5" class="w5 t1">Material 3</text>
-          </g>
-          <g transform="translate(489, 53)">
-            <rect width="54" height="21" rx="4" class="surface-2"/>
-            <text x="7" y="14" font-size="9.5" class="w5 t1">Room DB</text>
-          </g>
-          <g transform="translate(549, 53)">
-            <rect width="54" height="21" rx="4" class="surface-2"/>
-            <text x="7" y="14" font-size="9.5" class="w5 t1">CameraX</text>
-          </g>
-          <g transform="translate(609, 53)">
-            <rect width="77" height="21" rx="4" class="surface-2"/>
-            <text x="7" y="14" font-size="9.5" class="w5 t1">WorkManager</text>
-          </g>
-          <g transform="translate(692, 53)">
-            <rect width="66" height="21" rx="4" class="surface-2"/>
-            <text x="7" y="14" font-size="9.5" class="w5 t1">DataStore</text>
-          </g>
-          <line x1="22" y1="86" x2="818" y2="86" class="divider"/>
-        </g>
-        <g>
-          <g transform="translate(22, 104)" style="color:var(--accent-2);fill:var(--accent-2)"><rect x="3.5" y="3.5" width="9" height="9" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.35"/><path stroke="currentColor" stroke-width="1.35" stroke-linecap="round" d="M6 1.5v2m4-2v2m-4 9v2m4-2v2M1.5 6h2m-2 4h2m9-4h2m-2 4h2"/></g>
-          <text x="45" y="112" font-size="10.5" class="w7 t1" letter-spacing="0.4">AI, ML &amp; VISION</text>
-          <text x="45" y="125" font-size="9" class="w4 t3">CrowdCV · CodeGen · FoodGoal</text>
-          <rect class="sq" x="198" y="109" width="5.5" height="5.5" rx="1" fill="var(--accent-2)" style="animation-delay:0.18s"/>
-          <rect class="sq" x="206" y="109" width="5.5" height="5.5" rx="1" fill="var(--accent-2)" style="animation-delay:0.25s"/>
-          <rect class="sq" x="214" y="109" width="5.5" height="5.5" rx="1" fill="var(--accent-2)" style="animation-delay:0.32s"/>
-          <rect class="sq" x="222" y="109" width="5.5" height="5.5" rx="1" fill="var(--accent-2)" style="animation-delay:0.39s"/>
-          <rect class="sq" x="230" y="109" width="5.5" height="5.5" rx="1" fill="var(--accent-2)" style="animation-delay:0.46s"/>
-          <line x1="242" y1="99" x2="242" y2="127" class="divider"/>
-          
-          <g transform="translate(250, 102)">
+          <g transform="translate(252, 50)">
             <rect width="49" height="21" rx="4" class="surface-2"/>
             <text x="7" y="14" font-size="9.5" class="w5 t1">Python</text>
           </g>
-          <g transform="translate(305, 102)">
-            <rect width="49" height="21" rx="4" class="surface-2"/>
-            <text x="7" y="14" font-size="9.5" class="w5 t1">YOLOv8</text>
+          <g transform="translate(307, 50)">
+            <rect width="72" height="21" rx="4" class="surface-2"/>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">OpenAI API</text>
           </g>
-          <g transform="translate(360, 102)">
-            <rect width="49" height="21" rx="4" class="surface-2"/>
-            <text x="7" y="14" font-size="9.5" class="w5 t1">OpenCV</text>
-          </g>
-          <g transform="translate(415, 102)">
-            <rect width="66" height="21" rx="4" class="surface-2"/>
-            <text x="7" y="14" font-size="9.5" class="w5 t1">ByteTrack</text>
-          </g>
-          <g transform="translate(487, 102)">
-            <rect width="83" height="21" rx="4" class="surface-2"/>
-            <text x="7" y="14" font-size="9.5" class="w5 t1">scikit-learn</text>
-          </g>
-          <g transform="translate(576, 102)">
-            <rect width="43" height="21" rx="4" class="surface-2"/>
-            <text x="7" y="14" font-size="9.5" class="w5 t1">spaCy</text>
-          </g>
-          <g transform="translate(625, 102)">
+          <g transform="translate(385, 50)">
             <rect width="77" height="21" rx="4" class="surface-2"/>
             <text x="7" y="14" font-size="9.5" class="w5 t1">Ollama LLMs</text>
           </g>
-          <g transform="translate(708, 102)">
-            <rect width="66" height="21" rx="4" class="surface-2"/>
-            <text x="7" y="14" font-size="9.5" class="w5 t1">Streamlit</text>
+          <g transform="translate(468, 50)">
+            <rect width="49" height="21" rx="4" class="surface-2"/>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">YOLOv8</text>
           </g>
-          <line x1="22" y1="135" x2="818" y2="135" class="divider"/>
+          <g transform="translate(523, 50)">
+            <rect width="49" height="21" rx="4" class="surface-2"/>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">OpenCV</text>
+          </g>
+          <g transform="translate(578, 50)">
+            <rect width="66" height="21" rx="4" class="surface-2"/>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">ByteTrack</text>
+          </g>
+          <g transform="translate(650, 50)">
+            <rect width="83" height="21" rx="4" class="surface-2"/>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">scikit-learn</text>
+          </g>
+          <g transform="translate(739, 50)">
+            <rect width="43" height="21" rx="4" class="surface-2"/>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">spaCy</text>
+          </g>
+          <line x1="22" y1="83" x2="818" y2="83" class="divider"/>
         </g>
         <g>
-          <g transform="translate(22, 153)" style="color:var(--amber);fill:var(--amber)"><rect x="1.8" y="2.5" width="12.4" height="11" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.35"/><path stroke="currentColor" stroke-width="1.35" stroke-linecap="round" d="M1.8 5.6h12.4M6 8.3l-1.5 1.4L6 11.1m4-2.8l1.5 1.4-1.5 1.4"/></g>
-          <text x="45" y="161" font-size="10.5" class="w7 t1" letter-spacing="0.4">WEB &amp; BACKEND</text>
-          <text x="45" y="174" font-size="9" class="w4 t3">VSP ERP · satyam · STRIKE</text>
-          <rect class="sq" x="198" y="158" width="5.5" height="5.5" rx="1" fill="var(--amber)" style="animation-delay:0.36s"/>
-          <rect class="sq" x="206" y="158" width="5.5" height="5.5" rx="1" fill="var(--amber)" style="animation-delay:0.43s"/>
-          <rect class="sq" x="214" y="158" width="5.5" height="5.5" rx="1" fill="var(--amber)" style="animation-delay:0.50s"/>
-          <rect class="sq" x="222" y="158" width="5.5" height="5.5" rx="1" fill="var(--amber)" style="animation-delay:0.57s"/>
-          <rect class="sq" x="230" y="158" width="5.5" height="5.5" rx="1" fill="var(--surface-2)" style="animation-delay:0.64s"/>
-          <line x1="242" y1="148" x2="242" y2="176" class="divider"/>
+          <g transform="translate(22, 100)" style="color:var(--accent-2);fill:var(--accent-2)"><rect x="1.8" y="2.5" width="12.4" height="11" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.35"/><path stroke="currentColor" stroke-width="1.35" stroke-linecap="round" d="M1.8 5.6h12.4M6 8.3l-1.5 1.4L6 11.1m4-2.8l1.5 1.4-1.5 1.4"/></g>
+          <text x="45" y="108" font-size="10.5" class="w7 t1" letter-spacing="0.4">WEB &amp; BACKEND</text>
+          <text x="45" y="121" font-size="9" class="w4 t3">Node.js · Express · Next.js</text>
+          <rect class="sq" x="200" y="105" width="5.5" height="5.5" rx="1" fill="var(--accent-2)" style="animation-delay:0.18s"/>
+          <rect class="sq" x="208" y="105" width="5.5" height="5.5" rx="1" fill="var(--accent-2)" style="animation-delay:0.25s"/>
+          <rect class="sq" x="216" y="105" width="5.5" height="5.5" rx="1" fill="var(--accent-2)" style="animation-delay:0.32s"/>
+          <rect class="sq" x="224" y="105" width="5.5" height="5.5" rx="1" fill="var(--accent-2)" style="animation-delay:0.39s"/>
+          <rect class="sq" x="232" y="105" width="5.5" height="5.5" rx="1" fill="var(--accent-2)" style="animation-delay:0.46s"/>
+          <line x1="244" y1="96" x2="244" y2="123" class="divider"/>
           
-          <g transform="translate(250, 151)">
+          <g transform="translate(252, 98)">
             <rect width="72" height="21" rx="4" class="surface-2"/>
             <text x="7" y="14" font-size="9.5" class="w5 t1">JavaScript</text>
           </g>
-          <g transform="translate(328, 151)">
-            <rect width="112" height="21" rx="4" class="surface-2"/>
-            <text x="7" y="14" font-size="9.5" class="w5 t1">Node.js / Express</text>
+          <g transform="translate(330, 98)">
+            <rect width="54" height="21" rx="4" class="surface-2"/>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">Node.js</text>
           </g>
-          <g transform="translate(446, 151)">
-            <rect width="43" height="21" rx="4" class="surface-2"/>
-            <text x="7" y="14" font-size="9.5" class="w5 t1">MySQL</text>
-          </g>
-          <g transform="translate(495, 151)">
+          <g transform="translate(390, 98)">
             <rect width="72" height="21" rx="4" class="surface-2"/>
-            <text x="7" y="14" font-size="9.5" class="w5 t1">JWT / RBAC</text>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">Express.js</text>
           </g>
-          <g transform="translate(573, 151)">
+          <g transform="translate(468, 98)">
+            <rect width="66" height="21" rx="4" class="surface-2"/>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">REST APIs</text>
+          </g>
+          <g transform="translate(540, 98)">
+            <rect width="60" height="21" rx="4" class="surface-2"/>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">JWT Auth</text>
+          </g>
+          <g transform="translate(606, 98)">
+            <rect width="54" height="21" rx="4" class="surface-2"/>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">Next.js</text>
+          </g>
+          <g transform="translate(666, 98)">
             <rect width="83" height="21" rx="4" class="surface-2"/>
             <text x="7" y="14" font-size="9.5" class="w5 t1">HTML5 / CSS3</text>
           </g>
-          <g transform="translate(662, 151)">
-            <rect width="49" height="21" rx="4" class="surface-2"/>
-            <text x="7" y="14" font-size="9.5" class="w5 t1">PDFKit</text>
-          </g>
-          <g transform="translate(717, 151)">
-            <rect width="54" height="21" rx="4" class="surface-2"/>
-            <text x="7" y="14" font-size="9.5" class="w5 t1">ExcelJS</text>
-          </g>
-          <line x1="22" y1="184" x2="818" y2="184" class="divider"/>
+          <line x1="22" y1="131" x2="818" y2="131" class="divider"/>
         </g>
         <g>
-          <g transform="translate(22, 202)" style="color:var(--violet);fill:var(--violet)"><path fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" d="M8 1.8l5.2 3v6.4L8 14.2l-5.2-3V4.8L8 1.8Zm0 12.4V8m5.2-3.2L8 8 2.8 4.8"/></g>
-          <text x="45" y="210" font-size="10.5" class="w7 t1" letter-spacing="0.4">BUILD &amp; CLOUD</text>
-          <text x="45" y="223" font-size="9" class="w4 t3">Vanishly · VEIL-Photos · CI</text>
-          <rect class="sq" x="198" y="207" width="5.5" height="5.5" rx="1" fill="var(--violet)" style="animation-delay:0.54s"/>
-          <rect class="sq" x="206" y="207" width="5.5" height="5.5" rx="1" fill="var(--violet)" style="animation-delay:0.61s"/>
-          <rect class="sq" x="214" y="207" width="5.5" height="5.5" rx="1" fill="var(--violet)" style="animation-delay:0.68s"/>
-          <rect class="sq" x="222" y="207" width="5.5" height="5.5" rx="1" fill="var(--violet)" style="animation-delay:0.75s"/>
-          <rect class="sq" x="230" y="207" width="5.5" height="5.5" rx="1" fill="var(--surface-2)" style="animation-delay:0.82s"/>
-          <line x1="242" y1="197" x2="242" y2="225" class="divider"/>
+          <g transform="translate(22, 148)" style="color:var(--amber);fill:var(--amber)"><ellipse cx="8" cy="3.8" rx="5.2" ry="1.8" fill="none" stroke="currentColor" stroke-width="1.35"/><path fill="none" stroke="currentColor" stroke-width="1.35" d="M2.8 3.8v8.4c0 1 2.3 1.8 5.2 1.8s5.2-.8 5.2-1.8V3.8M2.8 8c0 1 2.3 1.8 5.2 1.8s5.2-.8 5.2-1.8"/></g>
+          <text x="45" y="156" font-size="10.5" class="w7 t1" letter-spacing="0.4">DATA &amp; CLOUD</text>
+          <text x="45" y="169" font-size="9" class="w4 t3">MySQL · Azure · IBM · GCP</text>
+          <rect class="sq" x="200" y="153" width="5.5" height="5.5" rx="1" fill="var(--amber)" style="animation-delay:0.36s"/>
+          <rect class="sq" x="208" y="153" width="5.5" height="5.5" rx="1" fill="var(--amber)" style="animation-delay:0.43s"/>
+          <rect class="sq" x="216" y="153" width="5.5" height="5.5" rx="1" fill="var(--amber)" style="animation-delay:0.50s"/>
+          <rect class="sq" x="224" y="153" width="5.5" height="5.5" rx="1" fill="var(--amber)" style="animation-delay:0.57s"/>
+          <rect class="sq" x="232" y="153" width="5.5" height="5.5" rx="1" fill="var(--surface-2)" style="animation-delay:0.64s"/>
+          <line x1="244" y1="144" x2="244" y2="171" class="divider"/>
           
-          <g transform="translate(250, 200)">
-            <rect width="72" height="21" rx="4" class="surface-2"/>
-            <text x="7" y="14" font-size="9.5" class="w5 t1">Gradle KTS</text>
+          <g transform="translate(252, 146)">
+            <rect width="31" height="21" rx="4" class="surface-2"/>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">SQL</text>
           </g>
-          <g transform="translate(328, 200)">
-            <rect width="60" height="21" rx="4" class="surface-2"/>
-            <text x="7" y="14" font-size="9.5" class="w5 t1">KSP / R8</text>
-          </g>
-          <g transform="translate(394, 200)">
-            <rect width="118" height="21" rx="4" class="surface-2"/>
-            <text x="7" y="14" font-size="9.5" class="w5 t1">Firebase Auth / AI</text>
-          </g>
-          <g transform="translate(518, 200)">
+          <g transform="translate(289, 146)">
             <rect width="43" height="21" rx="4" class="surface-2"/>
-            <text x="7" y="14" font-size="9.5" class="w5 t1">Moshi</text>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">MySQL</text>
           </g>
-          <g transform="translate(567, 200)">
+          <g transform="translate(338, 146)">
             <rect width="89" height="21" rx="4" class="surface-2"/>
-            <text x="7" y="14" font-size="9.5" class="w5 t1">gomobile / Go</text>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">Relational DB</text>
           </g>
-          <g transform="translate(662, 200)">
-            <rect width="112" height="21" rx="4" class="surface-2"/>
-            <text x="7" y="14" font-size="9.5" class="w5 t1">GitHub Actions CI</text>
+          <g transform="translate(433, 146)">
+            <rect width="100" height="21" rx="4" class="surface-2"/>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">Microsoft Azure</text>
+          </g>
+          <g transform="translate(539, 146)">
+            <rect width="66" height="21" rx="4" class="surface-2"/>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">IBM Cloud</text>
+          </g>
+          <g transform="translate(611, 146)">
+            <rect width="31" height="21" rx="4" class="surface-2"/>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">GCP</text>
+          </g>
+          <g transform="translate(648, 146)">
+            <rect width="49" height="21" rx="4" class="surface-2"/>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">Docker</text>
+          </g>
+          <line x1="22" y1="179" x2="818" y2="179" class="divider"/>
+        </g>
+        <g>
+          <g transform="translate(22, 196)" style="color:var(--violet);fill:var(--violet)"><path fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" d="M8 1.8l5.2 3v6.4L8 14.2l-5.2-3V4.8L8 1.8Zm0 12.4V8m5.2-3.2L8 8 2.8 4.8"/></g>
+          <text x="45" y="204" font-size="10.5" class="w7 t1" letter-spacing="0.4">IT, CORE &amp; TOOLS</text>
+          <text x="45" y="217" font-size="9" class="w4 t3">Linux · C · Networking · Git</text>
+          <rect class="sq" x="200" y="201" width="5.5" height="5.5" rx="1" fill="var(--violet)" style="animation-delay:0.54s"/>
+          <rect class="sq" x="208" y="201" width="5.5" height="5.5" rx="1" fill="var(--violet)" style="animation-delay:0.61s"/>
+          <rect class="sq" x="216" y="201" width="5.5" height="5.5" rx="1" fill="var(--violet)" style="animation-delay:0.68s"/>
+          <rect class="sq" x="224" y="201" width="5.5" height="5.5" rx="1" fill="var(--violet)" style="animation-delay:0.75s"/>
+          <rect class="sq" x="232" y="201" width="5.5" height="5.5" rx="1" fill="var(--surface-2)" style="animation-delay:0.82s"/>
+          <line x1="244" y1="192" x2="244" y2="219" class="divider"/>
+          
+          <g transform="translate(252, 194)">
+            <rect width="20" height="21" rx="4" class="surface-2"/>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">C</text>
+          </g>
+          <g transform="translate(278, 194)">
+            <rect width="77" height="21" rx="4" class="surface-2"/>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">Linux Admin</text>
+          </g>
+          <g transform="translate(361, 194)">
+            <rect width="54" height="21" rx="4" class="surface-2"/>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">Windows</text>
+          </g>
+          <g transform="translate(421, 194)">
+            <rect width="72" height="21" rx="4" class="surface-2"/>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">Networking</text>
+          </g>
+          <g transform="translate(499, 194)">
+            <rect width="83" height="21" rx="4" class="surface-2"/>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">Git / GitHub</text>
+          </g>
+          <g transform="translate(588, 194)">
+            <rect width="77" height="21" rx="4" class="surface-2"/>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">Claude Code</text>
+          </g>
+          <g transform="translate(671, 194)">
+            <rect width="43" height="21" rx="4" class="surface-2"/>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">Codex</text>
+          </g>
+          <g transform="translate(720, 194)">
+            <rect width="72" height="21" rx="4" class="surface-2"/>
+            <text x="7" y="14" font-size="9.5" class="w5 t1">DSA / DBMS</text>
           </g>
           
         </g>
 
     <!-- Specular Light Sweep -->
-    <rect class="sweep" x="0" y="-20" width="160" height="284" fill="url(#stack-sweep-grad)"/>
+    <rect class="sweep" x="0" y="-20" width="160" height="278" fill="url(#stack-sweep-grad)"/>
   </g>
 
   <!-- Chamfered Frame + Accent Bevel Lines -->
-  <path d="M 8.75 0.75 L 825.25 0.75 L 839.25 14.75 L 839.25 235.25 Q 839.25 243.25 831.25 243.25 L 14.75 243.25 L 0.75 229.25 L 0.75 8.75 Q 0.75 0.75 8.75 0.75 Z" class="frame"/>
+  <path d="M 8.75 0.75 L 825.25 0.75 L 839.25 14.75 L 839.25 229.25 Q 839.25 237.25 831.25 237.25 L 14.75 237.25 L 0.75 223.25 L 0.75 8.75 Q 0.75 0.75 8.75 0.75 Z" class="frame"/>
   <path d="M 808 0.75 L 826 0.75 L 839.25 14 L 839.25 30" stroke="var(--accent)" stroke-width="1.6" fill="none" stroke-opacity="0.85"/>
-  <path d="M 0.75 214 L 0.75 230 L 14 243.25 L 32 243.25" stroke="var(--accent-2)" stroke-width="1.4" fill="none" stroke-opacity="0.55"/>
+  <path d="M 0.75 208 L 0.75 224 L 14 237.25 L 32 237.25" stroke="var(--accent-2)" stroke-width="1.4" fill="none" stroke-opacity="0.55"/>
   <line x1="420" y1="0" x2="420" y2="7" stroke="var(--accent)" stroke-width="1.5" stroke-opacity="0.6"/>
        <rect x="418" y="5" width="4" height="4" rx="1" fill="var(--accent)"/>
-  <line x1="420" y1="237" x2="420" y2="244" stroke="var(--accent)" stroke-width="1.5" stroke-opacity="0.6"/>
-       <rect x="418" y="235" width="4" height="4" rx="1" fill="var(--accent)"/>
+  <line x1="420" y1="231" x2="420" y2="238" stroke="var(--accent)" stroke-width="1.5" stroke-opacity="0.6"/>
+       <rect x="418" y="229" width="4" height="4" rx="1" fill="var(--accent)"/>
 </svg>

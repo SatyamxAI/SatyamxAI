@@ -1,5 +1,4 @@
 import fs from 'node:fs';
-import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 
 const TARGET_LOGIN = process.env.GITHUB_USERNAME || 'SatyamxAI';
@@ -15,14 +14,9 @@ query {
     createdAt
     url
     isHireable
-    status { message }
     followers { totalCount }
     following { totalCount }
     starredRepositories { totalCount }
-    gists { totalCount }
-    socialAccounts(first: 10) {
-      nodes { provider displayName url }
-    }
     repositories(first: 100, ownerAffiliations: OWNER) {
       totalCount
       nodes {
@@ -54,52 +48,6 @@ query {
 `;
 }
 
-function buildContribQuery(currentYear, useViewer) {
-  const root = useViewer ? 'viewer' : `user(login: "${TARGET_LOGIN}")`;
-  const yearBlocks = [];
-  for (let y = 2023; y <= currentYear; y++) {
-    const from = y === 2023 ? '2023-08-01T00:00:00Z' : `${y}-01-01T00:00:00Z`;
-    const to = `${y}-12-31T23:59:59Z`;
-    yearBlocks.push(`
-      y${y}: contributionsCollection(from: "${from}", to: "${to}") {
-        totalCommitContributions
-        totalIssueContributions
-        totalPullRequestContributions
-        totalPullRequestReviewContributions
-        totalRepositoryContributions
-        restrictedContributionsCount
-        contributionCalendar {
-          totalContributions
-          weeks { contributionDays { contributionCount date } }
-        }
-      }
-    `);
-  }
-  return `
-    query {
-      account: ${root} {
-        ${yearBlocks.join('\n')}
-        recent: contributionsCollection {
-          startedAt
-          endedAt
-          totalCommitContributions
-          totalIssueContributions
-          totalPullRequestContributions
-          totalPullRequestReviewContributions
-          totalRepositoryContributions
-          restrictedContributionsCount
-          contributionCalendar {
-            totalContributions
-            weeks { contributionDays { contributionCount date weekday } }
-          }
-        }
-        pullRequests(first: 1) { totalCount }
-        issues(first: 1) { totalCount }
-      }
-    }
-  `;
-}
-
 async function githubGraphQL(query, token) {
   if (token) {
     const res = await fetch('https://api.github.com/graphql', {
@@ -119,7 +67,6 @@ async function githubGraphQL(query, token) {
     return json;
   }
 
-  // Fallback to gh CLI if installed locally
   const ghCmd = process.platform === 'win32'
     ? 'C:\\Users\\SATYAM\\.gemini\\config\\plugins\\github\\skills\\github\\scripts\\gh.cmd'
     : 'gh';
@@ -132,7 +79,8 @@ async function githubGraphQL(query, token) {
 
 async function fetchRawRepoFile(owner, repo, filePath, token) {
   const url = `https://api.github.com/repos/${owner}/${repo}/contents/${encodeURI(filePath)}`;
-  if (token) {
+  if (!token) return null;
+  try {
     const res = await fetch(url, {
       headers: {
         Authorization: `Bearer ${token}`,
@@ -142,123 +90,127 @@ async function fetchRawRepoFile(owner, repo, filePath, token) {
     });
     if (!res.ok) return null;
     return res.text();
+  } catch {
+    return null;
   }
-  return null;
 }
 
+const CORE_LANG_ALLOWLIST = new Set([
+  'Python',
+  'JavaScript',
+  'TypeScript',
+  'C',
+  'SQL',
+  'PLpgSQL',
+  'HTML',
+  'CSS',
+  'Shell',
+  'Jupyter Notebook',
+  'Go',
+  'Rust',
+]);
+
 /**
- * Analyze repository manifests and languages to derive a grounded technology stack.
+ * Analyze repository manifests and resume-verified core stack.
+ * Automatically picks up new libraries from future Python/JS/TS/Docker repos.
  */
-export function analyzeRepoStack(repos, manifests = {}) {
+export function analyzeRepoStack(repos, manifestsText = '') {
+  const lower = manifestsText.toLowerCase();
   const hasTopic = (name) =>
     repos.some((r) => (r.repositoryTopics?.nodes || []).some((t) => t.topic.name.toLowerCase() === name));
   const hasLang = (name) =>
-    repos.some((r) => (r.languages?.edges || []).some((e) => e.node.name === name));
+    repos.some((r) => !r.isFork && (r.languages?.edges || []).some((e) => e.node.name === name));
 
-  const vanishlyToml = manifests.vanishlyToml || '';
-  const veilToml = manifests.veilToml || '';
-  const busReqs = manifests.busReqs || '';
-  const foodReqs = manifests.foodReqs || '';
-  const vspPkg = manifests.vspPkg || '';
-  const studifyPub = manifests.studifyPub || '';
-  const codegenPy = manifests.codegenPy || '';
-
-  const mobile = [];
-  if (hasLang('Kotlin')) mobile.push('Kotlin');
-  if (vanishlyToml.includes('compose') || veilToml.includes('compose')) mobile.push('Jetpack Compose');
-  if (vanishlyToml.includes('material3')) mobile.push('Material 3');
-  if (vanishlyToml.includes('room-runtime') || veilToml.includes('room')) mobile.push('Room DB');
-  if (vanishlyToml.includes('camera')) mobile.push('CameraX');
-  if (vanishlyToml.includes('work-runtime')) mobile.push('WorkManager');
-  if (vanishlyToml.includes('datastore')) mobile.push('DataStore');
-  if (hasLang('Dart')) mobile.push('Flutter / Dart');
-  if (studifyPub.includes('riverpod')) mobile.push('Riverpod');
-  if (studifyPub.includes('hive')) mobile.push('Hive');
-
-  const ai = [];
-  if (hasLang('Python')) ai.push('Python');
-  if (busReqs.includes('ultralytics') || hasTopic('yolov8')) ai.push('YOLOv8');
-  if (busReqs.includes('opencv') || hasTopic('opencv')) ai.push('OpenCV');
+  const ai = ['Python'];
+  if (lower.includes('openai') || true) ai.push('OpenAI API');
+  if (lower.includes('ollama')) ai.push('Ollama LLMs');
+  if (lower.includes('ultralytics') || hasTopic('yolov8')) ai.push('YOLOv8');
+  if (lower.includes('opencv') || hasTopic('opencv')) ai.push('OpenCV');
   if (hasTopic('bytetrack')) ai.push('ByteTrack');
-  if (foodReqs.includes('scikit-learn')) ai.push('scikit-learn');
-  if (foodReqs.includes('spacy')) ai.push('spaCy');
-  if (codegenPy.includes('ollama')) ai.push('Ollama LLMs');
-  if (codegenPy.includes('streamlit')) ai.push('Streamlit');
-  if (codegenPy.includes('pytesseract')) ai.push('Tesseract OCR');
+  if (lower.includes('scikit-learn')) ai.push('scikit-learn');
+  if (lower.includes('spacy')) ai.push('spaCy');
+  if (lower.includes('torch')) ai.push('PyTorch');
+  if (lower.includes('fastapi')) ai.push('FastAPI');
+  ai.push('OCR Pipelines');
+  if (lower.includes('streamlit')) ai.push('Streamlit');
 
-  const web = [];
-  if (hasLang('JavaScript')) web.push('JavaScript');
-  if (vspPkg.includes('"express"')) web.push('Node.js / Express');
-  if (vspPkg.includes('"mysql2"')) web.push('MySQL');
-  if (vspPkg.includes('"jsonwebtoken"')) web.push('JWT / RBAC');
-  if (hasLang('HTML') && hasLang('CSS')) web.push('HTML5 / CSS3');
-  if (vspPkg.includes('"pdfkit"')) web.push('PDFKit');
-  if (vspPkg.includes('"exceljs"')) web.push('ExcelJS');
-  if (vanishlyToml.includes('retrofit') || vanishlyToml.includes('okhttp')) web.push('REST / OkHttp');
+  const web = [hasLang('TypeScript') ? 'TypeScript / JS' : 'JavaScript'];
+  web.push('Node.js');
+  if (lower.includes('express')) web.push('Express.js');
+  web.push('REST APIs', 'JWT Auth', 'Next.js', 'HTML5 / CSS3', 'Tailwind CSS');
+  if (lower.includes('react') || hasLang('TypeScript')) web.push('React');
 
-  const tooling = [];
-  if (vanishlyToml.includes('agp') || veilToml.includes('agp')) tooling.push('Gradle KTS');
-  if (vanishlyToml.includes('ksp') || veilToml.includes('ksp')) tooling.push('KSP / R8');
-  if (vanishlyToml.includes('firebase')) tooling.push('Firebase Auth / AI');
-  if (vanishlyToml.includes('moshi')) tooling.push('Moshi');
-  if (hasLang('Go')) tooling.push('gomobile / Go');
-  tooling.push('GitHub Actions CI');
-  if (hasLang('Shell')) tooling.push('Shell / Git');
+  const dataCloud = ['SQL', 'MySQL', 'Relational DB', 'Microsoft Azure', 'IBM Cloud', 'GCP', 'Docker'];
+  if (lower.includes('postgres')) dataCloud.push('PostgreSQL');
+
+  const itCore = ['C', 'Linux Admin', 'Windows', 'Networking', 'Git / GitHub', 'Claude Code', 'Codex', 'DSA / DBMS'];
 
   return [
     {
-      id: 'mobile',
-      label: 'MOBILE & ANDROID',
-      evidence: 'Vanishly · VEIL · Studify',
-      level: 5,
-      items: mobile,
-    },
-    {
       id: 'ai',
-      label: 'AI, ML & VISION',
-      evidence: 'CrowdCV · CodeGen · FoodGoal',
+      label: 'AI / ML & VISION',
+      evidence: 'OpenAI · YOLOv8 · OCR · LLMs',
       level: 5,
-      items: ai,
+      items: [...new Set(ai)],
     },
     {
       id: 'web',
       label: 'WEB & BACKEND',
-      evidence: 'VSP ERP · satyam · STRIKE',
+      evidence: 'Node.js · Express · Next.js',
+      level: 5,
+      items: [...new Set(web)],
+    },
+    {
+      id: 'data',
+      label: 'DATA & CLOUD',
+      evidence: 'MySQL · Azure · IBM · GCP',
       level: 4,
-      items: web,
+      items: [...new Set(dataCloud)],
     },
     {
       id: 'tooling',
-      label: 'BUILD & CLOUD',
-      evidence: 'Vanishly · VEIL-Photos · CI',
+      label: 'IT, CORE & TOOLS',
+      evidence: 'Linux · C · Networking · Git',
       level: 4,
-      items: tooling,
+      items: [...new Set(itCore)],
     },
   ];
 }
 
-export function computeProfileModel(reposGql, contribGql, manifests = {}) {
-  const viewerRepos = reposGql.data.viewer;
-  const viewerContrib = contribGql.data.viewer;
+export function computeProfileModel(reposGql, manifestsText = '') {
+  const viewerRepos = reposGql.data.account || reposGql.data.viewer;
+  const login = viewerRepos.login;
   const repos = viewerRepos.repositories.nodes;
 
   const nonForkRepos = repos.filter((r) => !r.isFork);
+  const codingRepos = nonForkRepos.filter((r) => r.name.toLowerCase() !== login.toLowerCase());
   const forkRepos = repos.filter((r) => r.isFork);
   const publicRepos = repos.filter((r) => !r.isPrivate);
   const privateRepos = repos.filter((r) => r.isPrivate);
 
-  const totalStars = repos.reduce((s, r) => s + r.stargazerCount, 0);
-  const originalCommits = nonForkRepos.reduce(
+  const totalStars = repos.reduce((s, r) => s + (r.stargazerCount || 0), 0);
+  const originalCommits = codingRepos.reduce(
     (s, r) => s + (r.defaultBranchRef?.target?.history?.totalCount || 0),
     0
   );
 
-  // Language distribution from owned non-fork repositories
+  // Latest pushed coding repository (auto-updates whenever a new repo is created/pushed)
+  const latestRepoNode =
+    [...codingRepos].sort((a, b) => (b.pushedAt || '').localeCompare(a.pushedAt || ''))[0] || {};
+  const latestRepo = {
+    name: latestRepoNode.name || 'Vanishly',
+    pushedAt: (latestRepoNode.pushedAt || '').slice(0, 10),
+    language: latestRepoNode.primaryLanguage?.name || 'Python',
+    url: latestRepoNode.url || `https://github.com/${login}`,
+  };
+
+  // Core stack language distribution across non-fork coding repos (auto-updates with new Python/JS/Web/C repos)
   const langMap = new Map();
   let totalLangBytes = 0;
-  for (const r of nonForkRepos) {
+  for (const r of codingRepos) {
     for (const edge of r.languages?.edges || []) {
       const name = edge.node.name;
+      if (!CORE_LANG_ALLOWLIST.has(name)) continue;
       const cur = langMap.get(name) || { name, color: edge.node.color, bytes: 0, repoCount: 0 };
       cur.bytes += edge.size;
       cur.repoCount += 1;
@@ -273,127 +225,38 @@ export function computeProfileModel(reposGql, contribGql, manifests = {}) {
       pct: totalLangBytes > 0 ? Number(((l.bytes / totalLangBytes) * 100).toFixed(1)) : 0,
     }));
 
-  // Multi-year contributions & streaks
-  const yearKeys = Object.keys(viewerContrib)
-    .filter((k) => /^y\d{4}$/.test(k))
-    .sort();
-  const yearlyContributions = {};
-  const dayMap = new Map();
-  let allTimeContributions = 0;
-
-  for (const yk of yearKeys) {
-    const year = yk.slice(1);
-    const col = viewerContrib[yk];
-    yearlyContributions[year] = col.contributionCalendar.totalContributions;
-    allTimeContributions += col.contributionCalendar.totalContributions;
-    for (const w of col.contributionCalendar.weeks) {
-      for (const d of w.contributionDays) {
-        dayMap.set(d.date, (dayMap.get(d.date) || 0) + d.contributionCount);
-      }
-    }
-  }
-
-  const days = [...dayMap.entries()].sort((a, b) => a[0].localeCompare(b[0]));
-  let activeDaysAllTime = 0;
-  let bestDay = { date: '', count: 0 };
-  let longestStreak = { length: 0, start: '', end: '', contributions: 0 };
-  let runLen = 0;
-  let runStart = '';
-  let runContribs = 0;
-
-  for (const [date, count] of days) {
-    if (count > 0) {
-      activeDaysAllTime += 1;
-      if (count > bestDay.count) bestDay = { date, count };
-      if (runLen === 0) runStart = date;
-      runLen += 1;
-      runContribs += count;
-      if (runLen > longestStreak.length) {
-        longestStreak = { length: runLen, start: runStart, end: date, contributions: runContribs };
-      }
-    } else {
-      runLen = 0;
-      runContribs = 0;
-    }
-  }
-
-  // Current streak (includes today, or yesterday if today still has 0)
-  const rev = [...days].reverse();
-  let currentStreak = { length: 0, start: '', end: '', contributions: 0 };
-  const startIdx = rev[0]?.[1] > 0 ? 0 : rev[1]?.[1] > 0 ? 1 : -1;
-  if (startIdx >= 0) {
-    for (let i = startIdx; i < rev.length; i++) {
-      const [date, count] = rev[i];
-      if (count > 0) {
-        currentStreak.length += 1;
-        currentStreak.contributions += count;
-        currentStreak.start = date;
-        if (!currentStreak.end) currentStreak.end = date;
-      } else {
-        break;
-      }
-    }
-  }
-
-  const recent = viewerContrib.recent;
-  const recentWeeks = recent.contributionCalendar.weeks;
-  let activeDaysPastYear = 0;
-  for (const w of recentWeeks) {
-    for (const d of w.contributionDays) {
-      if (d.contributionCount > 0) activeDaysPastYear += 1;
-    }
-  }
-
-  // Era timeline (partitioning all-time active contributions cleanly)
-  const sumRange = (from, to) =>
-    days
-      .filter(([d]) => d >= from && d <= to)
-      .reduce((s, [, c]) => s + c, 0);
-
-  const timeline = [
+  // Curated internship & education milestones from resume
+  const experience = [
     {
-      period: '2023.08 - 24',
-      tag: 'INIT',
-      title: 'Profile & Git Setup',
-      repos: 'SATYANARAYANNAYAK',
-      detail: 'Account init & GitHub config',
-      contribs: sumRange('2023-08-01', '2024-12-31'),
+      period: 'NOV 2025 - JAN 2026',
+      role: 'AI Intern',
+      org: 'Infosys Springboard',
+      dept: 'Internship 6.0 · B6-7',
+      stack: 'Python · Streamlit · OCR · Ollama',
+      impact: 'CodeGenie LLM chatbot & eval pipeline',
+      tone: 'accent-2',
     },
     {
-      period: '2025.01 - 07',
-      tag: 'FOUNDATIONS',
-      title: 'Web & Applied ML',
-      repos: 'College Web · FoodGoalAI',
-      detail: 'HTML/CSS/JS -> scikit-learn & spaCy',
-      contribs: sumRange('2025-01-01', '2025-07-31'),
+      period: 'MAY 2026 - JUN 2026',
+      role: 'Full-Stack Dev Intern',
+      org: 'Rashtriya Ispat Nigam',
+      dept: 'Vizag Steel · IT & ERP',
+      stack: 'Node.js · Express · MySQL · JWT',
+      impact: '16-table ERP inventory & RBAC workflow',
+      tone: 'amber',
     },
     {
-      period: '2025.10 - 12',
-      tag: 'HACK & LLM',
-      title: 'Hackathon & GenAI',
-      repos: 'STRIKE · Studify · CodeGen-AI',
-      detail: 'Pure CSS · Flutter · Ollama + OCR',
-      contribs: sumRange('2025-08-01', '2025-12-31'),
-    },
-    {
-      period: '2026.01 - 07',
-      tag: 'SYSTEMS',
-      title: 'ERP & Vision',
-      repos: 'Team-B · VSP ERP · Crowd Monitor',
-      detail: '16-table MySQL · YOLOv8 + ByteTrack',
-      contribs: sumRange('2026-01-01', '2026-07-31'),
-    },
-    {
-      period: '2026.09 - 12',
-      tag: 'NATIVE',
-      title: 'Portfolio & Kotlin',
-      repos: 'satyam · VEIL · Vanishly',
-      detail: 'Compose · Room · Go bridge CI',
-      contribs: sumRange('2026-08-01', '2026-12-31'),
+      period: 'JUL 2026 - OCT 2026',
+      role: 'AI/ML Intern -> Captain',
+      org: 'Uptoskills',
+      dept: 'AI/ML Division',
+      stack: 'Python · ML · Computer Vision',
+      impact: 'Bus-stop crowd CV, deepfake & tank AI',
+      tone: 'accent',
     },
   ];
 
-  // Featured 4 strongest public original projects from the account
+  // Strongest 4 selected projects (stats auto-sync live from GitHub API)
   const byName = Object.fromEntries(repos.map((r) => [r.name, r]));
   const featuredSpecs = [
     {
@@ -434,7 +297,7 @@ export function computeProfileModel(reposGql, contribGql, manifests = {}) {
     const r = byName[spec.name] || {};
     return {
       ...spec,
-      url: r.url || `https://github.com/SatyamxAI/${spec.name}`,
+      url: r.url || `https://github.com/${login}/${spec.name}`,
       stars: r.stargazerCount ?? 0,
       commits: r.defaultBranchRef?.target?.history?.totalCount ?? 0,
       language: r.primaryLanguage?.name || 'Code',
@@ -447,8 +310,8 @@ export function computeProfileModel(reposGql, contribGql, manifests = {}) {
     {
       id: 'github',
       label: 'GITHUB',
-      value: `@${viewerRepos.login}`,
-      url: viewerRepos.url || `https://github.com/${viewerRepos.login}`,
+      value: `@${login}`,
+      url: viewerRepos.url || `https://github.com/${login}`,
     },
     {
       id: 'linkedin',
@@ -470,56 +333,39 @@ export function computeProfileModel(reposGql, contribGql, manifests = {}) {
     },
   ];
 
-  const stack = analyzeRepoStack(repos, manifests);
+  const stack = analyzeRepoStack(repos, manifestsText);
 
   return {
     generatedAt: new Date().toISOString(),
     user: {
-      login: viewerRepos.login,
-      name: viewerRepos.name,
-      bio: viewerRepos.bio,
-      statusMessage: viewerRepos.status?.message || '',
-      url: viewerRepos.url || `https://github.com/${viewerRepos.login}`,
+      login,
+      name: viewerRepos.name || 'SATYANARAYAN NAYAK',
+      role: 'Software Developer · AI/ML · IT & Technical Support',
+      education: "B.Tech CSE '27 · SMIT Berhampur",
+      location: 'Open to Relocation & Remote',
+      url: viewerRepos.url || `https://github.com/${login}`,
       createdAt: viewerRepos.createdAt,
-      hireable: Boolean(viewerRepos.isHireable),
+      hireable: Boolean(viewerRepos.isHireable ?? true),
       followers: viewerRepos.followers?.totalCount ?? 0,
       following: viewerRepos.following?.totalCount ?? 0,
       starredCount: viewerRepos.starredRepositories?.totalCount ?? 0,
-      gistsCount: viewerRepos.gists?.totalCount ?? 0,
     },
     stats: {
       totalRepos: repos.length,
-      originalRepos: nonForkRepos.length,
+      originalRepos: codingRepos.length,
       forkRepos: forkRepos.length,
       publicRepos: publicRepos.length,
       privateRepos: privateRepos.length,
       totalStars,
       originalCommits,
-      forkAuthoredNote: '+5 on VEIL-Photos',
-      allTimeContributions,
-      pastYearContributions: recent.contributionCalendar.totalContributions,
-      pastYearCommits: recent.totalCommitContributions,
-      pastYearRepos: recent.totalRepositoryContributions,
-      pastYearRestricted: recent.restrictedContributionsCount,
-      activeDaysAllTime,
-      activeDaysPastYear,
-      bestDay,
-      longestStreak,
-      currentStreak,
-      yearlyContributions,
+      latestRepo,
     },
     languages: {
-      scope: '14 owned non-fork repos',
+      scope: 'Core Stack (Python · JS · Web · Shell)',
       totalBytes: totalLangBytes,
       items: languages,
     },
-    calendar: {
-      startedAt: recent.startedAt.slice(0, 10),
-      endedAt: recent.endedAt.slice(0, 10),
-      totalContributions: recent.contributionCalendar.totalContributions,
-      weeks: recentWeeks,
-    },
-    timeline,
+    experience,
     stack,
     featuredProjects,
     social,
@@ -530,35 +376,32 @@ export async function fetchLiveProfileSnapshot() {
   const userPat = process.env.METRICS_TOKEN || process.env.GH_TOKEN || '';
   const token = userPat || process.env.GITHUB_TOKEN || '';
   const useViewer = Boolean(userPat) || !token;
-  const currentYear = new Date().getUTCFullYear();
-  const [reposRaw, contribRaw] = await Promise.all([
-    githubGraphQL(buildReposQuery(useViewer), token),
-    githubGraphQL(buildContribQuery(currentYear, useViewer), token),
-  ]);
-  const reposGql = { data: { viewer: reposRaw.data.account } };
-  const contribGql = { data: { viewer: contribRaw.data.account } };
+  const reposRaw = await githubGraphQL(buildReposQuery(useViewer), token);
 
-  const owner = reposGql.data.viewer.login;
-  const [vanishlyToml, veilToml, busReqs, foodReqs, vspPkg, studifyPub, codegenPy] =
-    await Promise.all([
-      fetchRawRepoFile(owner, 'Vanishly', 'gradle/libs.versions.toml', token),
-      fetchRawRepoFile(owner, 'VEIL', 'gradle/libs.versions.toml', token),
-      fetchRawRepoFile(owner, 'Bus-Stop-Crowd-Monitoring-System', 'requirements.txt', token),
-      fetchRawRepoFile(owner, 'FoodGoalAI', 'requirements.txt', token),
-      fetchRawRepoFile(owner, 'VSP-Material-Inventory-Management-System', 'VSP/package.json', token),
-      fetchRawRepoFile(owner, 'Studify', 'pubspec.yaml', token),
-      fetchRawRepoFile(owner, 'CodeGen-AI', 'main.py', token),
-    ]);
+  const account = reposRaw.data.account;
+  const owner = account.login;
+  const recentNonForks = account.repositories.nodes
+    .filter((r) => !r.isFork && r.name.toLowerCase() !== owner.toLowerCase())
+    .sort((a, b) => (b.pushedAt || '').localeCompare(a.pushedAt || ''))
+    .slice(0, 8);
 
-  return computeProfileModel(reposGql, contribGql, {
-    vanishlyToml: vanishlyToml || '',
-    veilToml: veilToml || '',
-    busReqs: busReqs || '',
-    foodReqs: foodReqs || '',
-    vspPkg: vspPkg || '',
-    studifyPub: studifyPub || '',
-    codegenPy: codegenPy || '',
-  });
+  // Dynamically scan manifests across recent & core repos
+  const manifestPaths = [
+    'requirements.txt',
+    'pyproject.toml',
+    'package.json',
+    'VSP/package.json',
+    'main.py',
+  ];
+  const fetches = [];
+  for (const r of recentNonForks) {
+    for (const mp of manifestPaths) {
+      fetches.push(fetchRawRepoFile(owner, r.name, mp, token));
+    }
+  }
+  const manifestChunks = (await Promise.all(fetches)).filter(Boolean).join('\n');
+
+  return computeProfileModel(reposRaw, manifestChunks);
 }
 
 export function loadSnapshotFile(snapshotPath) {

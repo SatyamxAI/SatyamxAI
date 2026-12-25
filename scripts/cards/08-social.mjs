@@ -25,7 +25,7 @@ export function renderSocialCards(data) {
       height: 80,
       durationSec: durations[idx],
       bevel: 10,
-      tag: `08.${idx + 1}`,
+      tag: `07.${idx + 1}`,
       meta: '',
       title: `${s.label} — ${s.value}`,
       desc: `Redirect to SatyamxAI ${s.label}: ${s.url}`,

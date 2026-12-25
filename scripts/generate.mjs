@@ -4,11 +4,10 @@ import { fileURLToPath } from 'node:url';
 import { fetchLiveProfileSnapshot, loadSnapshotFile } from './github-data.mjs';
 import { embedOptimizedFontSubsets } from './font-embedder.mjs';
 import { renderHeroCard } from './cards/01-hero.mjs';
-import { renderTimelineCard } from './cards/02-timeline.mjs';
+import { renderExperienceCard } from './cards/02-experience.mjs';
 import { renderStackCard } from './cards/03-stack.mjs';
 import { renderStatsCard } from './cards/04-stats.mjs';
 import { renderLanguagesCard } from './cards/05-languages.mjs';
-import { renderContributionsCard } from './cards/06-contributions.mjs';
 import { renderProjectCards } from './cards/07-projects.mjs';
 import { renderSocialCards } from './cards/08-social.mjs';
 import { renderFooterCard } from './cards/09-footer.mjs';
@@ -35,14 +34,13 @@ async function main() {
 
   const outputs = [
     { file: '01-hero.svg', raw: renderHeroCard(data) },
-    { file: '02-timeline.svg', raw: renderTimelineCard(data) },
+    { file: '02-experience.svg', raw: renderExperienceCard(data) },
     { file: '03-stack.svg', raw: renderStackCard(data) },
     { file: '04-stats.svg', raw: renderStatsCard(data) },
     { file: '05-languages.svg', raw: renderLanguagesCard(data) },
-    { file: '06-contributions.svg', raw: renderContributionsCard(data) },
     ...renderProjectCards(data).map((p) => ({ file: p.file, raw: p.svg })),
     ...renderSocialCards(data).map((s) => ({ file: s.file, raw: s.svg })),
-    { file: '09-footer.svg', raw: renderFooterCard(data) },
+    { file: '08-footer.svg', raw: renderFooterCard(data) },
   ];
 
   // Clean out stale SVG files before writing fresh set

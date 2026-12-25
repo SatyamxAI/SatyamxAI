@@ -10,11 +10,10 @@ const README_PATH = path.join(ROOT, 'README.md');
 
 const EXPECTED_CARDS = [
   '01-hero.svg',
-  '02-timeline.svg',
+  '02-experience.svg',
   '03-stack.svg',
   '04-stats.svg',
   '05-languages.svg',
-  '06-contributions.svg',
   'project-01.svg',
   'project-02.svg',
   'project-03.svg',
@@ -23,7 +22,7 @@ const EXPECTED_CARDS = [
   'social-linkedin.svg',
   'social-portfolio.svg',
   'social-instagram.svg',
-  '09-footer.svg',
+  '08-footer.svg',
 ];
 
 let failures = 0;
@@ -53,6 +52,11 @@ for (const file of EXPECTED_CARDS) {
   check(!svg.includes('/* __FONT_FACES__ */'), `${file}: font placeholder replaced`);
   check(!svg.includes('proton.me') && !svg.includes('mailto:'), `${file}: must not contain email`);
 
+  // Ensure Kotlin/Dart/Flutter are omitted from profile-level cards (only Vanishly project-01 keeps its own repo language)
+  if (file !== 'project-01.svg') {
+    check(!/\bKotlin\b|\bJetpack Compose\b|\bFlutter\b|\bDart\b/i.test(svg), `${file}: unexpected mobile-only tech outside Vanishly card`);
+  }
+
   check(svg.includes('@media (prefers-color-scheme: light)'), `${file}: light theme support`);
   check(svg.includes('@media (prefers-reduced-motion: reduce)'), `${file}: reduced-motion support`);
   check(svg.includes('@keyframes sqWave'), `${file}: square sequence animation`);
@@ -75,9 +79,8 @@ for (const file of EXPECTED_CARDS) {
     }
   }
 
-  check(sizeKB < 85, `${file}: size ${sizeKB.toFixed(1)} KB exceeds 85 KB budget`);
+  check(sizeKB < 65, `${file}: size ${sizeKB.toFixed(1)} KB exceeds 65 KB budget`);
 
-  // Every card in README must be wrapped in an <a href="..."> link and have descriptive alt text
   const linkedImgRegex = new RegExp(`<a href="https:\\/\\/[^"]+">[\\s\\S]*?src="\\.\\/cards\\/${file.replace('.', '\\.')}"[^>]*alt="([^"]+)"[\\s\\S]*?<\\/a>`);
   const m = readme.match(linkedImgRegex);
   const alt = m?.[1] || '';
